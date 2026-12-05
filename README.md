@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CollegeCompass – separated prototype source
 
 ## Project structure
@@ -38,3 +39,6 @@ CollegeCompass_Project/
 - The chance labels are only meaningful when valid, matching historical cutoff rows have been imported. They are not admission guarantees or statistically calibrated probabilities.
 - Add only college images and senior contact/profile details that you have permission to publish.
 - Keep the three JavaScript files loaded in the order shown in `index.html`: `data.js`, then `state.js`, then `app.js`.
+=======
+# college-compass
+>>>>>>> 1a2ea3ac8224fd11ff0bb6c47202742b361c30b6
