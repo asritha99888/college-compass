@@ -3,13 +3,25 @@
 
 import { supabase } from '../lib/supabase';
 
-export async function registerStudent(email, password) {
+export async function registerStudent(email, password, fullName) {
   const { data, error } = await supabase.auth.signUp({
     email,
     password,
+    options: {
+      data: {
+        full_name: fullName,
+      },
+    },
   });
 
   if (error) throw error;
+
+  console.log('Supabase signup response:', {
+    userCreated: !!data.user,
+    emailConfirmed: !!data.user?.email_confirmed_at,
+    sessionCreated: !!data.session,
+    userMetadata: data.user?.user_metadata,
+  });
 
   return data;
 }

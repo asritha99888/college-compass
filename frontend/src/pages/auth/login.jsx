@@ -74,7 +74,7 @@ function Login() {
                     />
 
                     <div className="forgot-password">
-                        <a href="#">Forgot Password?</a>
+                        <a href="/forgot-password">Forgot Password?</a>
                     </div>
 
                     <div className="register-link">
@@ -94,5 +94,5 @@ function Login() {
 
         </div>
     );
-    }
+}
 export default Login;

@@ -8,6 +8,7 @@ import {
 function Register() {
   // Form information
   const [email, setEmail] = useState('');
+  const [fullName, setFullName] = useState('');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [otp, setOtp] = useState('');
@@ -37,9 +38,9 @@ function Register() {
 
     try {
       setLoading(true);
-
-      await registerStudent(email, password);
-
+      console.log('Registration details:', { email, fullName });
+      console.log('Name being sent:', fullName.trim());
+      await registerStudent(email, password, fullName.trim());
       setStep('verify');
       setMessage('OTP sent! Check your email.');
 
@@ -92,6 +93,14 @@ function Register() {
               placeholder="Enter your email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              required
+            />
+            <label>Full Name</label>
+            <input
+              type="text"
+              placeholder="Enter your full name"
+              value={fullName}
+              onChange={(e) => setFullName(e.target.value)}
               required
             />
 
