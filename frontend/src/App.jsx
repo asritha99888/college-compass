@@ -6,6 +6,7 @@ import Login from './pages/auth/login';
 import Register from './pages/auth/Register';
 import ForgotPassword from './pages/auth/ForgotPassword';
 import ResetPassword from './pages/auth/ResetPassword';
+import ExploreOptions from './pages/explore/ExploreOptions';
 function App() {
   return (
     <BrowserRouter>
@@ -43,6 +44,7 @@ function App() {
           path="/reset-password"
           element={<ResetPassword />}
         />
+        <Route path="/explore" element={<ExploreOptions />} />
 
       </Routes>
     </BrowserRouter>
