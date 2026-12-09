@@ -1,0 +1,142 @@
+/* Page background */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: #f3f6fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Register card */
+.register-card {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    padding: 35px 38px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(30, 60, 100, 0.12);
+}
+
+/* Main heading */
+.register-card h1 {
+    text-align: center;
+    color: #203f70;
+    font-size: 32px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+/* Secondary heading */
+.register-card h2 {
+    text-align: center;
+    color: #203f70;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Form */
+.register-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.register-card label {
+    color: #354f73;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 17px;
+    margin-bottom: 9px;
+}
+
+/* Input fields */
+.register-card input {
+    width: 100%;
+    height: 52px;
+    padding: 12px 14px;
+    border: 1px solid #d1dbe8;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.register-card input:focus {
+    border-color: #2872d8;
+    box-shadow: 0 0 0 3px rgba(40, 114, 216, 0.1);
+}
+
+/* Buttons */
+.register-card button {
+    align-self: flex-start;
+    margin-top: 22px;
+    padding: 14px 28px;
+    background: #216bd0;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.register-card button:hover {
+    background: #1555ad;
+    transform: translateY(-1px);
+}
+
+.register-card button:disabled {
+    background: #8aaddb;
+    cursor: not-allowed;
+}
+
+/* OTP information */
+.register-card form p {
+    color: #52647b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Error message */
+.register-card .error {
+    color: #dc2626;
+    background: #fef2f2;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+/* Success message */
+.register-card .message {
+    color: #15803d;
+    background: #f0fdf4;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+/* Success section */
+.register-card>div h2 {
+    color: #15803d;
+}
+
+.register-card>div p {
+    text-align: center;
+    color: #52647b;
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+    .register-card {
+        padding: 28px 22px;
+    }
+
+    .register-card h1 {
+        font-size: 27px;
+    }
+}
