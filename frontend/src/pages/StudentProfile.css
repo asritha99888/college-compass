@@ -1,0 +1,106 @@
+.student-profile-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #f4f6fb;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h1 {
+    text-align: center;
+    color: #243b64;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.profile-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d5d9e2;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4169e1;
+}
+
+.save-profile-btn {
+    width: 100%;
+    padding: 14px;
+    background: #243b64;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.save-profile-btn:hover {
+    background: #34558c;
+}
+
+.save-profile-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.skip-profile-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    background: transparent;
+    color: #243b64;
+    border: 1px solid #243b64;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.skip-profile-btn:hover {
+    background: #f0f3f8;
+}
+
+.profile-message {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #287a42;
+}
