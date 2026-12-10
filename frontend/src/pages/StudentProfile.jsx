@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { supabase } from "../supabase";
+import { supabase } from "../lib/supabase";
 import "./StudentProfile.css";
 
 function StudentProfile() {
@@ -166,7 +166,7 @@ function StudentProfile() {
             setMessage("Profile saved successfully!");
 
             setTimeout(() => {
-                navigate("/dashboard");
+                navigate("/explore");
             }, 1000);
 
         } catch (error) {
@@ -181,7 +181,7 @@ function StudentProfile() {
 
     // Skip profile and go to dashboard
     const handleSkip = () => {
-        navigate("/dashboard");
+        navigate("/explore");
     };
 
     if (fetching) {

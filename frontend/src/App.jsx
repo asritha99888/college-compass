@@ -6,35 +6,27 @@ import Login from './pages/auth/login';
 import Register from './pages/auth/Register';
 import ForgotPassword from './pages/auth/ForgotPassword';
 import ResetPassword from './pages/auth/ResetPassword';
+
+// Other pages
 import ExploreOptions from './pages/explore/ExploreOptions';
+import StudentProfile from './pages/StudentProfile';
+
 function App() {
   return (
     <BrowserRouter>
       <Routes>
 
-        {/* Default route: Open Login page */}
+        {/* Default route */}
         <Route
           path="/"
           element={<Navigate to="/login" replace />}
         />
 
-        {/* Student Login */}
-        <Route
-          path="/login"
-          element={<Login />}
-        />
+        {/* Authentication */}
+        <Route path="/login" element={<Login />} />
 
-        {/* Student Registration */}
-        <Route
-          path="/register"
-          element={<Register />}
-        />
+        <Route path="/register" element={<Register />} />
 
-        {/* Redirect unknown URLs to Login */}
-        <Route
-          path="*"
-          element={<Navigate to="/login" replace />}
-        />
         <Route
           path="/forgot-password"
           element={<ForgotPassword />}
@@ -44,7 +36,24 @@ function App() {
           path="/reset-password"
           element={<ResetPassword />}
         />
-        <Route path="/explore" element={<ExploreOptions />} />
+
+        {/* Student Profile */}
+        <Route
+          path="/student-profile"
+          element={<StudentProfile />}
+        />
+
+        {/* Explore Options */}
+        <Route
+          path="/explore"
+          element={<ExploreOptions />}
+        />
+
+        {/* Redirect unknown URLs */}
+        <Route
+          path="*"
+          element={<Navigate to="/login" replace />}
+        />
 
       </Routes>
     </BrowserRouter>

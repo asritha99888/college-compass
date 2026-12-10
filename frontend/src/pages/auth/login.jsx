@@ -1,8 +1,12 @@
 import './login.css';
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { loginStudent } from '../../services/authServiceTemp.js';
 
 function Login() {
+
+    const navigate = useNavigate();
+
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [loading, setLoading] = useState(false);
@@ -22,7 +26,9 @@ function Login() {
 
             console.log('Logged in user:', data.user);
 
-            setMessage('Login successful! Welcome to CollegeCompass.');
+            // Navigate to Student Profile after successful login
+            navigate('/student-profile');
+
         } catch (err) {
             setError(err.message || 'Login failed. Please try again.');
         } finally {
@@ -33,6 +39,7 @@ function Login() {
     return (
         <div className="login-container">
             <div className="login-card">
+
                 <a href="/" className="home-pill-btn">
                     ← Home
                 </a>
@@ -43,8 +50,10 @@ function Login() {
                 {message && <div className="success-banner">{message}</div>}
 
                 <form onSubmit={handleLogin} className="login-form">
+
                     <div className="input-group">
                         <label htmlFor="email">Username / Email</label>
+
                         <input
                             id="email"
                             type="email"
@@ -57,6 +66,7 @@ function Login() {
 
                     <div className="input-group">
                         <label htmlFor="password">Password</label>
+
                         <input
                             id="password"
                             type="password"
@@ -67,19 +77,28 @@ function Login() {
                         />
                     </div>
 
-                    <button type="submit" className="signin-btn" disabled={loading}>
+                    <button
+                        type="submit"
+                        className="signin-btn"
+                        disabled={loading}
+                    >
                         {loading ? 'SIGNING IN...' : 'SIGN IN'}
                     </button>
+
                 </form>
 
                 <div className="login-footer">
+
                     <a href="/forgot-password" className="footer-link">
                         Forgot Password?
                     </a>
+
                     <a href="/register" className="footer-link">
                         Don't Have an Account?
                     </a>
+
                 </div>
+
             </div>
         </div>
     );
