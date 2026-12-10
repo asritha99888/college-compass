@@ -1,7 +1,8 @@
 
 import './ExploreOptions.css';
 import { useNavigate } from 'react-router-dom';
-
+import { useEffect, useState } from 'react';
+import { supabase } from '../../lib/supabase';
 function Icon({ type }) {
     const common = {
         width: 30,
@@ -35,6 +36,26 @@ function Icon({ type }) {
 
 function ExploreOptions() {
     const navigate = useNavigate();
+    const [studentName, setStudentName] = useState('Student');
+
+    useEffect(() => {
+        async function fetchStudentName() {
+            const { data: { user }, error } = await supabase.auth.getUser();
+
+            if (error) {
+                console.error('Error fetching student:', error.message);
+                return;
+            }
+
+            const name = user?.user_metadata?.full_name;
+
+            if (name) {
+                setStudentName(name);
+            }
+        }
+
+        fetchStudentName();
+    }, []);
 
     const features = [
         {
@@ -67,7 +88,25 @@ function ExploreOptions() {
         <div className="dashboard">
             <aside className="dashboard-sidebar">
                 <div className="brand">
-                    <div className="brand-compass">✧</div>
+                    <div className="brand-compass">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="19" stroke="currentColor" strokeWidth="1.8" />
+                            <path d="M24 7V11 M41 24H37 M24 41V37 M7 24H11"
+                                stroke="currentColor" strokeWidth="1.5" />
+                            {/* Large north-pointing needle */}
+                            <path
+                                d="M24 8L29 24L24 21L19 24L24 8Z"
+                                fill="currentColor"
+                            />
+
+                            {/* Large south-pointing needle */}
+                            <path
+                                d="M24 40L19 24L24 27L29 24L24 40Z"
+                                fill="#9BB8DF"
+                            />
+                            <circle cx="24" cy="24" r="2" fill="currentColor" />
+                        </svg>
+                    </div>
                     <span>College<span>Compass</span></span>
                 </div>
 
@@ -106,8 +145,10 @@ function ExploreOptions() {
                         <Icon type="bell" />
                     </button>
                     <button className="profile-button" onClick={() => navigate('/profile')}>
-                        <span className="profile-avatar">S</span>
-                        <span>Student</span>
+                        <span className="profile-avatar">
+                            {studentName.charAt(0).toUpperCase()}
+                        </span>
+                        <span>{studentName}</span>
                         <span className="profile-chevron">⌄</span>
                     </button>
                 </header>

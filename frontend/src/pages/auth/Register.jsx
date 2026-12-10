@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import './Register.css';
 import {
   registerStudent,
@@ -7,6 +8,7 @@ import {
 
 function Register() {
   // Form information
+  const navigate = useNavigate();
   const [email, setEmail] = useState('');
   const [fullName, setFullName] = useState('');
   const [password, setPassword] = useState('');
@@ -66,6 +68,9 @@ function Register() {
       setStep('success');
       setMessage('Registration completed successfully!');
 
+      setTimeout(() => {
+        navigate('/student-profile');
+      }, 1000);
     } catch (err) {
       setError(err.message);
     } finally {

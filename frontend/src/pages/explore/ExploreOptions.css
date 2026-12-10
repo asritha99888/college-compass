@@ -1,4 +1,18 @@
+/* =========================================
+   COLLEGE COMPASS - DASHBOARD
+   ========================================= */
+
 /* ===== Global ===== */
+:root {
+    --primary: #0B1D36;
+    --heading: #142238;
+    --text: #475569;
+    --icon: #263B55;
+    --soft-blue: #D6E0ED;
+    --surface: #E8EDF4;
+    --white: #F8FAFC;
+    --border: #CBD5E1;
+}
 
 * {
     box-sizing: border-box;
@@ -7,8 +21,8 @@
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    color: #101d3a;
-    background: #ffffff;
+    color: #1E293B;
+    background: #FFFFFF;
 }
 
 button {
@@ -19,7 +33,7 @@ button {
     display: flex;
     min-height: 100vh;
     width: 100%;
-    background: #ffffff;
+    background: #FFFFFF;
 }
 
 /* ===== Sidebar ===== */
@@ -27,9 +41,9 @@ button {
 .dashboard-sidebar {
     width: 250px;
     flex-shrink: 0;
-    background: #ffffff;
-    border-right: 1px solid #dce5f1;
-    padding: 28px 24px;
+    background: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+    padding: 24px 20px;
     display: flex;
     flex-direction: column;
 }
@@ -39,32 +53,40 @@ button {
     align-items: center;
     justify-content: center;
     gap: 9px;
-    color: #17365d;
+    color: #13294B;
     font-size: 19px;
     font-weight: 750;
     white-space: nowrap;
-    margin: 8px 0 58px;
+    margin: 6px 0 45px;
 }
 
 .brand>span>span {
-    color: #17365d;
+    color: #13294B;
 }
 
 .brand-compass {
     width: 42px;
     height: 42px;
-    border: 3px solid #17365d;
+    border: 3px solid #13294B;
     border-radius: 50%;
     display: grid;
     place-items: center;
+    color: #13294B;
     font-size: 30px;
     line-height: 1;
 }
 
+.brand-compass svg {
+    width: 36px;
+    height: 36px;
+}
+
+/* ===== Sidebar Navigation ===== */
+
 .sidebar-nav {
     display: flex;
     flex-direction: column;
-    gap: 13px;
+    gap: 10px;
 }
 
 .nav-item {
@@ -72,70 +94,74 @@ button {
     display: flex;
     align-items: center;
     gap: 15px;
-    padding: 14px 17px;
+    padding: 12px 15px;
     border: none;
     border-radius: 12px;
     background: transparent;
-    color: #263d5c;
-    font-size: 16px;
+    color: #64748B;
+    font-size: 15px;
     text-align: left;
     cursor: pointer;
     transition: background 0.2s ease;
 }
 
 .nav-item svg {
-    width: 23px;
-    height: 23px;
+    width: 21px;
+    height: 21px;
+    color: #334155;
 }
 
 .nav-item:hover,
 .nav-item.active {
-    background: #e5eefb;
-    color: #17365d;
+    background: #E8EEF5;
+    color: #13294B;
 }
 
 .nav-item.active {
     font-weight: 650;
-    box-shadow: inset 3px 0 #17365d;
+    box-shadow: inset 3px 0 #13294B;
 }
+
+/* ===== Sidebar Bottom ===== */
 
 .sidebar-bottom {
     margin-top: auto;
 }
 
 .motivation-card {
-    min-height: 175px;
-    background: #f0f4fa;
+    min-height: 145px;
+    background: #F4F7FA;
     border-radius: 17px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    margin-bottom: 28px;
-    padding: 18px;
-    color: #17365d;
+    margin-bottom: 20px;
+    padding: 15px;
+    color: #13294B;
 }
 
 .motivation-card svg {
-    width: 37px;
-    height: 37px;
+    width: 32px;
+    height: 32px;
     margin-bottom: 10px;
 }
 
 .motivation-card h3 {
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.45;
     margin: 0;
+    color: #1E293B;
 }
 
 .motivation-line {
     width: 55px;
     height: 3px;
-    background: #17365d;
+    background: #13294B;
     border-radius: 5px;
     transform: rotate(-9deg);
-    margin-top: 15px;
+    margin-top: 13px;
 }
 
 .logout-button {
@@ -143,17 +169,18 @@ button {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 12px 17px;
+    padding: 12px 15px;
     border: none;
     background: transparent;
-    color: #263d5c;
+    color: #64748B;
     font-size: 15px;
     cursor: pointer;
 }
 
 .logout-button svg {
-    width: 22px;
-    height: 22px;
+    width: 21px;
+    height: 21px;
+    color: #334155;
 }
 
 /* ===== Main Area ===== */
@@ -161,11 +188,11 @@ button {
 .dashboard-main {
     flex: 1;
     min-width: 0;
-    padding: 0 25px 30px 30px;
+    padding: 0 24px 22px 28px;
 }
 
 .dashboard-header {
-    height: 75px;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -176,7 +203,7 @@ button {
     position: relative;
     border: none;
     background: transparent;
-    color: #17365d;
+    color: #13294B;
     cursor: pointer;
 }
 
@@ -187,7 +214,7 @@ button {
     right: 0;
     width: 8px;
     height: 8px;
-    background: #17365d;
+    background: #13294B;
     border-radius: 50%;
 }
 
@@ -202,7 +229,7 @@ button {
     gap: 11px;
     border: none;
     background: transparent;
-    color: #172b4d;
+    color: #1E293B;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
@@ -212,8 +239,8 @@ button {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: #17365d;
-    color: white;
+    background: #13294B;
+    color: #FFFFFF;
     display: grid;
     place-items: center;
     font-size: 17px;
@@ -222,48 +249,49 @@ button {
 
 .profile-chevron {
     font-size: 20px;
+    color: #64748B;
 }
 
 /* ===== Welcome Banner ===== */
 
 .welcome-banner {
     position: relative;
-    min-height: 220px;
+    min-height: 180px;
     overflow: hidden;
     display: flex;
     align-items: center;
-    background: #eaf1fb;
-    border: 1px solid #dce5f1;
+    background: #D5DFEC;
+    border: 1px solid #E2E8F0;
     border-radius: 17px;
-    margin-bottom: 34px;
+    margin-bottom: 25px;
 }
 
 .welcome-content {
     position: relative;
     z-index: 2;
-    padding: 35px 38px;
+    padding: 25px 32px;
 }
 
 .welcome-label {
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 750;
-    letter-spacing: 5px;
-    color: #17365d;
+    letter-spacing: 4px;
+    color: #64748B;
     margin: 0 0 8px;
 }
 
 .welcome-content h1 {
-    font-size: clamp(30px, 3vw, 43px);
+    font-size: clamp(30px, 3vw, 36px);
     line-height: 1.15;
-    color: #10274a;
-    margin: 0 0 12px;
+    color: #1E293B;
+    margin: 0 0 10px;
     font-weight: 750;
 }
 
 .welcome-content>p:not(.welcome-label) {
-    color: #172b4d;
-    font-size: 17px;
-    line-height: 1.55;
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.5;
     margin: 0;
 }
 
@@ -271,41 +299,48 @@ button {
     width: 65px;
     height: 3px;
     border-radius: 5px;
-    background: #17365d;
-    margin-top: 16px;
+    background: #13294B;
+    margin-top: 13px;
 }
 
 .welcome-campus {
     position: absolute;
-    inset: 0 0 0 43%;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 43%;
     background-image:
-        linear-gradient(90deg, #eaf1fb 0%, rgba(234, 241, 251, 0.65) 19%, transparent 48%),
+        linear-gradient(90deg,
+            #D5DFEC 0%,
+            rgba(244, 247, 250, 0.45) 20%,
+            transparent 55%),
         url("/images/campus-banner.jpeg");
     background-size: cover;
-    background-position: center;
+    background-position: center 39%;
+    background-repeat: no-repeat;
 }
 
 /* ===== Explore Heading ===== */
 
 .explore-section {
-    margin-bottom: 28px;
+    margin-bottom: 22px;
 }
 
 .section-title {
     display: flex;
     align-items: center;
-    gap: 20px;
-    color: #101d3a;
-    font-size: 25px;
-    margin: 0 0 20px;
+    gap: 15px;
+    color: #1E293B;
+    font-size: 23px;
+    margin: 0 0 15px;
     font-weight: 700;
 }
 
 .section-accent {
-    width: 6px;
-    height: 39px;
+    width: 5px;
+    height: 33px;
     border-radius: 5px;
-    background: #17365d;
+    background: #13294B;
 }
 
 /* ===== Feature Cards ===== */
@@ -313,109 +348,109 @@ button {
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px 24px;
+    gap: 15px 20px;
 }
 
 .feature-card {
-    min-height: 130px;
+    min-height: 118px;
     width: 100%;
     display: flex;
     align-items: center;
     position: relative;
-    gap: 22px;
-    padding: 20px 27px;
-    background: #ffffff;
-    border: 1px solid #dce5f1;
-    border-radius: 17px;
-    box-shadow: 0 3px 8px rgba(23, 54, 93, 0.06);
+    gap: 18px;
+    padding: 16px 22px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(19, 41, 75, 0.05);
     text-align: left;
     cursor: pointer;
     transition: 0.2s ease;
 }
 
 .feature-card:hover {
-    border-color: #aabbd2;
-    box-shadow: 0 6px 16px rgba(23, 54, 93, 0.1);
+    border-color: #CBD5E1;
+    box-shadow: 0 6px 16px rgba(19, 41, 75, 0.09);
     transform: translateY(-2px);
 }
 
 .feature-icon {
-    width: 96px;
-    height: 96px;
-    min-width: 96px;
+    width: 76px;
+    height: 76px;
+    min-width: 76px;
     border-radius: 50%;
-    background: #e7effa;
-    color: #17365d;
+    background: #E8EEF5;
+    color: #334155;
     display: grid;
     place-items: center;
 }
 
 .feature-icon svg {
-    width: 45px;
-    height: 45px;
+    width: 37px;
+    height: 37px;
     stroke-width: 2;
 }
 
 .feature-copy {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 6px;
     padding-right: 35px;
 }
 
 .feature-copy strong {
-    font-size: 21px;
-    color: #101d3a;
+    font-size: 19px;
+    color: #1E293B;
     font-weight: 700;
 }
 
 .feature-copy>span {
-    color: #354965;
-    font-size: 16px;
-    line-height: 1.5;
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.4;
 }
 
 .feature-arrow {
     position: absolute;
-    right: 22px;
-    top: 28px;
-    width: 43px;
-    height: 43px;
+    right: 15px;
+    top: 15px;
+    width: 34px;
+    height: 34px;
     border-radius: 50%;
-    background: #eff4fb;
-    color: #17365d;
+    background: #E8EEF5;
+    color: #334155;
     display: grid;
     place-items: center;
 }
 
 .feature-arrow svg {
-    width: 23px;
-    height: 23px;
+    width: 20px;
+    height: 20px;
 }
 
 /* ===== AI Interest Guide ===== */
 
 .ai-guide-card {
-    min-height: 137px;
+    min-height: 118px;
     display: flex;
     align-items: center;
-    gap: 25px;
-    padding: 22px 30px;
-    border: 1px solid #d6e1f2;
+    gap: 20px;
+    padding: 18px 24px;
+    border: 1px solid #E2E8F0;
     border-radius: 17px;
-    background: #eaf1fb;
+    background: #e5e6ec;
     position: relative;
     overflow: hidden;
 }
 
 .ai-sparkles {
-    color: #17365d;
-    min-width: 65px;
+    color: #334155;
+    min-width: 55px;
 }
 
 .ai-sparkles svg {
-    width: 53px;
-    height: 53px;
+    width: 45px;
+    height: 45px;
     stroke-width: 1.8;
 }
 
@@ -428,43 +463,43 @@ button {
 .ai-title-row {
     display: flex;
     align-items: center;
-    gap: 17px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
 .ai-title-row h2 {
-    font-size: 23px;
-    color: #101d3a;
+    font-size: 21px;
+    color: #1E293B;
     margin: 0;
 }
 
 .ai-badge {
-    background: #d6e3f7;
-    color: #17365d;
-    padding: 7px 15px;
+    background: #E8EEF5;
+    color: #334155;
+    padding: 6px 12px;
     border-radius: 22px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 650;
 }
 
 .ai-guide-content p {
-    color: #354965;
-    font-size: 15px;
-    line-height: 1.6;
-    margin: 9px 0 0;
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 7px 0 0;
 }
 
 .ai-chat-button {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 11px;
-    background: #17365d;
-    color: white;
+    gap: 10px;
+    background: #13294B;
+    color: #FFFFFF;
     border: none;
     border-radius: 35px;
-    padding: 16px 25px;
-    font-size: 15px;
+    padding: 13px 21px;
+    font-size: 14px;
     font-weight: 600;
     white-space: nowrap;
     cursor: pointer;
@@ -472,7 +507,7 @@ button {
 }
 
 .ai-chat-button:hover {
-    background: #294d76;
+    background: #1E3A60;
 }
 
 .ai-chat-button svg {
@@ -480,7 +515,7 @@ button {
     height: 20px;
 }
 
-/* ===== Responsive ===== */
+/* ===== Responsive: Tablet ===== */
 
 @media (max-width: 1100px) {
     .dashboard-sidebar {
@@ -494,23 +529,34 @@ button {
 
     .feature-card {
         gap: 15px;
-        padding: 18px;
+        padding: 15px;
     }
 
     .feature-icon {
-        width: 72px;
-        height: 72px;
-        min-width: 72px;
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+    }
+
+    .feature-icon svg {
+        width: 32px;
+        height: 32px;
     }
 
     .feature-copy strong {
-        font-size: 18px;
+        font-size: 17px;
     }
 
     .feature-copy>span {
-        font-size: 14px;
+        font-size: 13px;
+    }
+
+    .feature-copy {
+        padding-right: 25px;
     }
 }
+
+/* ===== Responsive: Mobile ===== */
 
 @media (max-width: 760px) {
     .dashboard {
@@ -530,11 +576,13 @@ button {
     .sidebar-nav {
         flex-direction: row;
         flex-wrap: wrap;
+        gap: 7px;
     }
 
     .nav-item {
         width: auto;
         padding: 10px;
+        font-size: 13px;
     }
 
     .sidebar-bottom {
@@ -545,17 +593,30 @@ button {
         padding: 0 15px 20px;
     }
 
+    .dashboard-header {
+        height: 58px;
+    }
+
+    .welcome-banner {
+        min-height: 165px;
+        margin-bottom: 20px;
+    }
+
     .welcome-content {
-        padding: 25px;
+        padding: 22px;
     }
 
     .welcome-campus {
-        opacity: 0.25;
+        opacity: 0.35;
         left: 20%;
     }
 
     .welcome-content h1 {
-        font-size: 30px;
+        font-size: 28px;
+    }
+
+    .welcome-content>p:not(.welcome-label) {
+        font-size: 13px;
     }
 
     .section-title {
@@ -564,6 +625,10 @@ button {
 
     .feature-grid {
         grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        min-height: 105px;
     }
 
     .ai-guide-card {
