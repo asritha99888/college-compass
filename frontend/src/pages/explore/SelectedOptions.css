@@ -219,3 +219,24 @@
 .continue-recommendations-button:hover {
     background: #244481;
 }
+
+.institute-type-checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 18px 0;
+}
+
+.institute-type-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.institute-type-checkbox input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}

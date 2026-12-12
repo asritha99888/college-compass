@@ -1,0 +1,782 @@
+{
+  "Assam University, Silchar": {
+    "name": "Assam University, Silchar",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior": {
+    "name": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Birla Institute of Technology, Deoghar Off-Campus": {
+    "name": "Birla Institute of Technology, Deoghar Off-Campus",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Birla Institute of Technology, Mesra, Ranchi": {
+    "name": "Birla Institute of Technology, Mesra, Ranchi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Birla Institute of Technology, Patna Off-Campus": {
+    "name": "Birla Institute of Technology, Patna Off-Campus",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Central institute of Technology Kokrajar, Assam": {
+    "name": "Central institute of Technology Kokrajar, Assam",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Central University of Haryana": {
+    "name": "Central University of Haryana",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Central University of Jammu": {
+    "name": "Central University of Jammu",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Central University of Rajasthan, Rajasthan": {
+    "name": "Central University of Rajasthan, Rajasthan",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai)": {
+    "name": "Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "CU Jharkhand": {
+    "name": "CU Jharkhand",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Dr. B R Ambedkar National Institute of Technology, Jalandhar": {
+    "name": "Dr. B R Ambedkar National Institute of Technology, Jalandhar",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Punjab"
+  },
+  "Gati Shakti Vishwavidyalaya, Vadodara": {
+    "name": "Gati Shakti Vishwavidyalaya, Vadodara",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal": {
+    "name": "Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Gurukula Kangri Vishwavidyalaya, Haridwar": {
+    "name": "Gurukula Kangri Vishwavidyalaya, Haridwar",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Indian Institute of Carpet Technology, Bhadohi": {
+    "name": "Indian Institute of Carpet Technology, Bhadohi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Indian Institute of Engineering Science and Technology, Shibpur": {
+    "name": "Indian Institute of Engineering Science and Technology, Shibpur",
+    "type": "IIEST",
+    "selectionGroup": "NIT",
+    "state": "West Bengal"
+  },
+  "Indian Institute of Handloom Technology(IIHT), Varanasi": {
+    "name": "Indian Institute of Handloom Technology(IIHT), Varanasi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Indian Institute of Handloom Technology, Salem": {
+    "name": "Indian Institute of Handloom Technology, Salem",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Indian Institute of Information Technology (IIIT) Nagpur": {
+    "name": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology (IIIT) Pune": {
+    "name": "Indian Institute of Information Technology (IIIT) Pune",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology (IIIT) Ranchi": {
+    "name": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology (IIIT), Sri City, Chittoor": {
+    "name": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology (IIIT)Kota, Rajasthan": {
+    "name": "Indian Institute of Information Technology (IIIT)Kota, Rajasthan",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Bhagalpur": {
+    "name": "Indian Institute of Information Technology Bhagalpur",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Bhopal": {
+    "name": "Indian Institute of Information Technology Bhopal",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh": {
+    "name": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Guwahati": {
+    "name": "Indian Institute of Information Technology Guwahati",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Lucknow": {
+    "name": "Indian Institute of Information Technology Lucknow",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Manipur": {
+    "name": "Indian Institute of Information Technology Manipur",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR": {
+    "name": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Surat": {
+    "name": "Indian Institute of Information Technology Surat",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology Tiruchirappalli": {
+    "name": "Indian Institute of Information Technology Tiruchirappalli",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT) Dharwad": {
+    "name": "Indian Institute of Information Technology(IIIT) Dharwad",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT) Kalyani, West Bengal": {
+    "name": "Indian Institute of Information Technology(IIIT) Kalyani, West Bengal",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT) Kilohrad, Sonepat, Haryana": {
+    "name": "Indian Institute of Information Technology(IIIT) Kilohrad, Sonepat, Haryana",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT) Kottayam": {
+    "name": "Indian Institute of Information Technology(IIIT) Kottayam",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT) Una, Himachal Pradesh": {
+    "name": "Indian Institute of Information Technology(IIIT) Una, Himachal Pradesh",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology(IIIT), Vadodara, Gujrat": {
+    "name": "Indian Institute of Information Technology(IIIT), Vadodara, Gujrat",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology, Agartala": {
+    "name": "Indian Institute of Information Technology, Agartala",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology, Allahabad": {
+    "name": "Indian Institute of Information Technology, Allahabad",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram": {
+    "name": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian institute of information technology, Raichur, Karnataka": {
+    "name": "Indian institute of information technology, Raichur, Karnataka",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)": {
+    "name": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Indian Institute of Technology (BHU) Varanasi": {
+    "name": "Indian Institute of Technology (BHU) Varanasi",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology (ISM) Dhanbad": {
+    "name": "Indian Institute of Technology (ISM) Dhanbad",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Bhilai": {
+    "name": "Indian Institute of Technology Bhilai",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Bhubaneswar": {
+    "name": "Indian Institute of Technology Bhubaneswar",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Bombay": {
+    "name": "Indian Institute of Technology Bombay",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Delhi": {
+    "name": "Indian Institute of Technology Delhi",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Dharwad": {
+    "name": "Indian Institute of Technology Dharwad",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Gandhinagar": {
+    "name": "Indian Institute of Technology Gandhinagar",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Goa": {
+    "name": "Indian Institute of Technology Goa",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Guwahati": {
+    "name": "Indian Institute of Technology Guwahati",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Hyderabad": {
+    "name": "Indian Institute of Technology Hyderabad",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Indore": {
+    "name": "Indian Institute of Technology Indore",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Jammu": {
+    "name": "Indian Institute of Technology Jammu",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Jodhpur": {
+    "name": "Indian Institute of Technology Jodhpur",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Kanpur": {
+    "name": "Indian Institute of Technology Kanpur",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Kharagpur": {
+    "name": "Indian Institute of Technology Kharagpur",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Madras": {
+    "name": "Indian Institute of Technology Madras",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Mandi": {
+    "name": "Indian Institute of Technology Mandi",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Palakkad": {
+    "name": "Indian Institute of Technology Palakkad",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Patna": {
+    "name": "Indian Institute of Technology Patna",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Roorkee": {
+    "name": "Indian Institute of Technology Roorkee",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Ropar": {
+    "name": "Indian Institute of Technology Ropar",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Indian Institute of Technology Tirupati": {
+    "name": "Indian Institute of Technology Tirupati",
+    "type": "IIT",
+    "selectionGroup": "IIT",
+    "state": null
+  },
+  "Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar": {
+    "name": "Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)": {
+    "name": "Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Institute of Infrastructure, Technology, Research and Management-Ahmedabad": {
+    "name": "Institute of Infrastructure, Technology, Research and Management-Ahmedabad",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Institute of Technology, Guru Ghasidas Vishwavidyalaya (A Central University), Bilaspur, (C.G.)": {
+    "name": "Institute of Technology, Guru Ghasidas Vishwavidyalaya (A Central University), Bilaspur, (C.G.)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "International Institute of Information Technology, Bhubaneswar": {
+    "name": "International Institute of Information Technology, Bhubaneswar",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "International Institute of Information Technology, Naya Raipur": {
+    "name": "International Institute of Information Technology, Naya Raipur",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Islamic University of Science and Technology Kashmir": {
+    "name": "Islamic University of Science and Technology Kashmir",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "J.K. Institute of Applied Physics & Technology, Department of Electronics & Communication, University of Allahabad- Allahabad": {
+    "name": "J.K. Institute of Applied Physics & Technology, Department of Electronics & Communication, University of Allahabad- Allahabad",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Jawaharlal Nehru University, Delhi": {
+    "name": "Jawaharlal Nehru University, Delhi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Malaviya National Institute of Technology Jaipur": {
+    "name": "Malaviya National Institute of Technology Jaipur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Rajasthan"
+  },
+  "Maulana Azad National Institute of Technology Bhopal": {
+    "name": "Maulana Azad National Institute of Technology Bhopal",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Madhya Pradesh"
+  },
+  "Mizoram University, Aizawl": {
+    "name": "Mizoram University, Aizawl",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Motilal Nehru National Institute of Technology Allahabad": {
+    "name": "Motilal Nehru National Institute of Technology Allahabad",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Uttar Pradesh"
+  },
+  "National Institute of Advanced Manufacturing Technology, Ranchi": {
+    "name": "National Institute of Advanced Manufacturing Technology, Ranchi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Electronics and Information Technology, Ajmer (Rajasthan)": {
+    "name": "National Institute of Electronics and Information Technology, Ajmer (Rajasthan)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)": {
+    "name": "National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Electronics and Information Technology, Gorakhpur (UP)": {
+    "name": "National Institute of Electronics and Information Technology, Gorakhpur (UP)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Electronics and Information Technology, Patna (Bihar)": {
+    "name": "National Institute of Electronics and Information Technology, Patna (Bihar)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Electronics and Information Technology, Ropar (Punjab)": {
+    "name": "National Institute of Electronics and Information Technology, Ropar (Punjab)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Food Technology Entrepreneurship and Management, Kundli": {
+    "name": "National Institute of Food Technology Entrepreneurship and Management, Kundli",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Food Technology Entrepreneurship and Management, Thanjavur": {
+    "name": "National Institute of Food Technology Entrepreneurship and Management, Thanjavur",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "National Institute of Technology Agartala": {
+    "name": "National Institute of Technology Agartala",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Tripura"
+  },
+  "National Institute of Technology Arunachal Pradesh": {
+    "name": "National Institute of Technology Arunachal Pradesh",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Arunachal Pradesh"
+  },
+  "National Institute of Technology Calicut": {
+    "name": "National Institute of Technology Calicut",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Kerala"
+  },
+  "National Institute of Technology Delhi": {
+    "name": "National Institute of Technology Delhi",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Delhi"
+  },
+  "National Institute of Technology Durgapur": {
+    "name": "National Institute of Technology Durgapur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "West Bengal"
+  },
+  "National Institute of Technology Goa": {
+    "name": "National Institute of Technology Goa",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Goa"
+  },
+  "National Institute of Technology Hamirpur": {
+    "name": "National Institute of Technology Hamirpur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Himachal Pradesh"
+  },
+  "National Institute of Technology Karnataka, Surathkal": {
+    "name": "National Institute of Technology Karnataka, Surathkal",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Karnataka"
+  },
+  "National Institute of Technology Meghalaya": {
+    "name": "National Institute of Technology Meghalaya",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Meghalaya"
+  },
+  "National Institute of Technology Nagaland": {
+    "name": "National Institute of Technology Nagaland",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Nagaland"
+  },
+  "National Institute of Technology Patna": {
+    "name": "National Institute of Technology Patna",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Bihar"
+  },
+  "National Institute of Technology Puducherry": {
+    "name": "National Institute of Technology Puducherry",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Puducherry"
+  },
+  "National Institute of Technology Raipur": {
+    "name": "National Institute of Technology Raipur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Chhattisgarh"
+  },
+  "National Institute of Technology Sikkim": {
+    "name": "National Institute of Technology Sikkim",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Sikkim"
+  },
+  "National Institute of Technology, Andhra Pradesh": {
+    "name": "National Institute of Technology, Andhra Pradesh",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Andhra Pradesh"
+  },
+  "National Institute of Technology, Jamshedpur": {
+    "name": "National Institute of Technology, Jamshedpur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Jharkhand"
+  },
+  "National Institute of Technology, Kurukshetra": {
+    "name": "National Institute of Technology, Kurukshetra",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Haryana"
+  },
+  "National Institute of Technology, Manipur": {
+    "name": "National Institute of Technology, Manipur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Manipur"
+  },
+  "National Institute of Technology, Mizoram": {
+    "name": "National Institute of Technology, Mizoram",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Mizoram"
+  },
+  "National Institute of Technology, Rourkela": {
+    "name": "National Institute of Technology, Rourkela",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Odisha"
+  },
+  "National Institute of Technology, Silchar": {
+    "name": "National Institute of Technology, Silchar",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Assam"
+  },
+  "National Institute of Technology, Srinagar": {
+    "name": "National Institute of Technology, Srinagar",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Jammu and Kashmir"
+  },
+  "National Institute of Technology, Tiruchirappalli": {
+    "name": "National Institute of Technology, Tiruchirappalli",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Tamil Nadu"
+  },
+  "National Institute of Technology, Uttarakhand": {
+    "name": "National Institute of Technology, Uttarakhand",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Uttarakhand"
+  },
+  "National Institute of Technology, Warangal": {
+    "name": "National Institute of Technology, Warangal",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Telangana"
+  },
+  "North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh": {
+    "name": "North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "North-Eastern Hill University, Shillong": {
+    "name": "North-Eastern Hill University, Shillong",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur": {
+    "name": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "type": "IIIT",
+    "selectionGroup": "IIIT",
+    "state": null
+  },
+  "Puducherry Technological University, Puducherry": {
+    "name": "Puducherry Technological University, Puducherry",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Punjab Engineering College, Chandigarh": {
+    "name": "Punjab Engineering College, Chandigarh",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP)": {
+    "name": "Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP)",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Sant Longowal Institute of Engineering and Technology": {
+    "name": "Sant Longowal Institute of Engineering and Technology",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Sardar Vallabhbhai National Institute of Technology, Surat": {
+    "name": "Sardar Vallabhbhai National Institute of Technology, Surat",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Gujarat"
+  },
+  "School of Engineering, Tezpur University, Napaam, Tezpur": {
+    "name": "School of Engineering, Tezpur University, Napaam, Tezpur",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "School of Planning & Architecture, Bhopal": {
+    "name": "School of Planning & Architecture, Bhopal",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "School of Planning & Architecture, New Delhi": {
+    "name": "School of Planning & Architecture, New Delhi",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "School of Planning & Architecture: Vijayawada": {
+    "name": "School of Planning & Architecture: Vijayawada",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur": {
+    "name": "School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Shri G. S. Institute of Technology and Science Indore": {
+    "name": "Shri G. S. Institute of Technology and Science Indore",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir": {
+    "name": "Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "University of Hyderabad": {
+    "name": "University of Hyderabad",
+    "type": "GFTI",
+    "selectionGroup": "GFTI",
+    "state": null
+  },
+  "Visvesvaraya National Institute of Technology, Nagpur": {
+    "name": "Visvesvaraya National Institute of Technology, Nagpur",
+    "type": "NIT",
+    "selectionGroup": "NIT",
+    "state": "Maharashtra"
+  }
+}

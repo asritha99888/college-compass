@@ -1,0 +1,234 @@
+.josaa-page {
+    padding: 32px;
+    color: #1f2937;
+}
+
+.josaa-heading {
+    margin-bottom: 28px;
+}
+
+.josaa-eyebrow {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.josaa-heading h1 {
+    margin: 8px 0;
+    font-size: 30px;
+    color: #172554;
+}
+
+.josaa-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.josaa-form-card,
+.josaa-results {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 28px;
+}
+
+.josaa-form-card h2,
+.josaa-results h2 {
+    margin-top: 0;
+    color: #172554;
+}
+
+.josaa-form-description {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+.josaa-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.josaa-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.josaa-field label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.josaa-field input,
+.josaa-field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.josaa-field input:focus,
+.josaa-field select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.josaa-search-button {
+    margin-top: 24px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.josaa-search-button:hover {
+    background: #1d4ed8;
+}
+
+.josaa-search-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.josaa-error {
+    padding: 14px;
+    margin-bottom: 20px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border-radius: 8px;
+}
+
+.josaa-results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.josaa-results-heading p {
+    color: #64748b;
+}
+
+.josaa-result-count {
+    padding: 8px 12px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.josaa-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.josaa-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+    font-size: 13px;
+}
+
+.josaa-table th,
+.josaa-table td {
+    padding: 13px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.josaa-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 700;
+}
+
+.josaa-table td {
+    color: #334155;
+}
+
+.josaa-status {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 11px;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.josaa-status.within_historical_range {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.josaa-status.better_than_historical_opening {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.josaa-status.beyond_historical_closing {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.josaa-empty {
+    padding: 24px;
+    text-align: center;
+    color: #64748b;
+}
+
+.josaa-analysis-note {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.josaa-analysis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.josaa-analysis-card {
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.josaa-analysis-card h3 {
+    color: #172554;
+    font-size: 15px;
+}
+
+.josaa-analysis-card p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .josaa-page {
+        padding: 18px;
+    }
+
+    .josaa-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .josaa-results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

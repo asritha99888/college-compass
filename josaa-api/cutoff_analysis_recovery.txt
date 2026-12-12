@@ -1,0 +1,1287 @@
+
+===== CODE: <module> =====
+Variables: ()
+Constants: (0, None, ('Path',), ('defaultdict',), 'data', 'cutoffs.json', 0.2, 0.3, 0.5, (2023, 2024, 2025), <code object load_cutoff_data at 0x00000179301B3B40, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 18>, <code object validate_student_rank at 0x00000179306002D0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 26>, <code object calculate_rank_margin at 0x00000179305957A0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 40>, <code object classify_competitiveness at 0x00000179305E1730, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 47>, <code object calculate_cutoff_trend at 0x0000017930436970, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 63>, <code object get_normalized_weights at 0x000001793016F4B0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 81>, <code object analyse_option at 0x0000017930693C30, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 98>, <code object analyse_cutoffs at 0x00000179304CC2E0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 194>, <code object print_ranking at 0x000001793055E2F0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 325>, '__main__', 5000, 3000, 'OPEN', 'Gender-Neutral', 'AI', ('jee_main_rank', 'jee_advanced_rank', 'category', 'gender', 'quota'), 'Total college-branch options:', 'totalOptions', 'JEE Main rank:', 'jeeMainRank', 'JEE Advanced rank:', 'jeeAdvancedRank', 'Category:', 'category', 'Gender:', 'gender', 'Quota:', 'quota', 'Skipped due to missing rank:', 'skippedMissingRank', 'TOP 10 HISTORICAL-FIT OPTIONS', 'admissionFitRanking', 'TOP 10 SAFETY-RANKED OPTIONS', 'safetyRanking', (None,), (10,))
+Names: ('json', 'pathlib', 'Path', 'collections', 'defaultdict', '__file__', 'resolve', 'parent', 'BASE_DIR', 'DATA_FILE', 'YEAR_WEIGHTS', 'load_cutoff_data', 'validate_student_rank', 'calculate_rank_margin', 'classify_competitiveness', 'calculate_cutoff_trend', 'get_normalized_weights', 'analyse_option', 'analyse_cutoffs', 'print_ranking', '__name__', 'sample', 'print')
+  0           RESUME                   0
+
+  2           LOAD_CONST               0 (0)
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              0 (json)
+              STORE_NAME               0 (json)
+
+  3           LOAD_CONST               0 (0)
+              LOAD_CONST               2 (('Path',))
+              IMPORT_NAME              1 (pathlib)
+              IMPORT_FROM              2 (Path)
+              STORE_NAME               2 (Path)
+              POP_TOP
+
+  4           LOAD_CONST               0 (0)
+              LOAD_CONST               3 (('defaultdict',))
+              IMPORT_NAME              3 (collections)
+              IMPORT_FROM              4 (defaultdict)
+              STORE_NAME               4 (defaultdict)
+              POP_TOP
+
+  7           LOAD_NAME                2 (Path)
+              PUSH_NULL
+              LOAD_NAME                5 (__file__)
+              CALL                     1
+              LOAD_ATTR               13 (resolve + NULL|self)
+              CALL                     0
+              LOAD_ATTR               14 (parent)
+              STORE_NAME               8 (BASE_DIR)
+
+  8           LOAD_NAME                8 (BASE_DIR)
+              LOAD_CONST               4 ('data')
+              BINARY_OP               11 (/)
+              LOAD_CONST               5 ('cutoffs.json')
+              BINARY_OP               11 (/)
+              STORE_NAME               9 (DATA_FILE)
+
+ 12           LOAD_CONST               6 (0.2)
+
+ 13           LOAD_CONST               7 (0.3)
+
+ 14           LOAD_CONST               8 (0.5)
+
+ 11           LOAD_CONST               9 ((2023, 2024, 2025))
+              BUILD_CONST_KEY_MAP      3
+              STORE_NAME              10 (YEAR_WEIGHTS)
+
+ 18           LOAD_CONST              10 (<code object load_cutoff_data at 0x00000179301B3B40, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 18>)
+              MAKE_FUNCTION
+              STORE_NAME              11 (load_cutoff_data)
+
+ 26           LOAD_CONST              11 (<code object validate_student_rank at 0x00000179306002D0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 26>)
+              MAKE_FUNCTION
+              STORE_NAME              12 (validate_student_rank)
+
+ 40           LOAD_CONST              12 (<code object calculate_rank_margin at 0x00000179305957A0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 40>)
+              MAKE_FUNCTION
+              STORE_NAME              13 (calculate_rank_margin)
+
+ 47           LOAD_CONST              13 (<code object classify_competitiveness at 0x00000179305E1730, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 47>)
+              MAKE_FUNCTION
+              STORE_NAME              14 (classify_competitiveness)
+
+ 63           LOAD_CONST              14 (<code object calculate_cutoff_trend at 0x0000017930436970, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 63>)
+              MAKE_FUNCTION
+              STORE_NAME              15 (calculate_cutoff_trend)
+
+ 81           LOAD_CONST              15 (<code object get_normalized_weights at 0x000001793016F4B0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 81>)
+              MAKE_FUNCTION
+              STORE_NAME              16 (get_normalized_weights)
+
+ 98           LOAD_CONST              16 (<code object analyse_option at 0x0000017930693C30, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 98>)
+              MAKE_FUNCTION
+              STORE_NAME              17 (analyse_option)
+
+200           NOP
+
+194           LOAD_CONST              44 ((None,))
+              LOAD_CONST              17 (<code object analyse_cutoffs at 0x00000179304CC2E0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 194>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              18 (analyse_cutoffs)
+
+325           LOAD_CONST              45 ((10,))
+              LOAD_CONST              18 (<code object print_ranking at 0x000001793055E2F0, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 325>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              19 (print_ranking)
+
+349           LOAD_NAME               20 (__name__)
+              LOAD_CONST              19 ('__main__')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE      119 (to L1)
+
+350           LOAD_NAME               18 (analyse_cutoffs)
+              PUSH_NULL
+
+351           LOAD_CONST              20 (5000)
+
+352           LOAD_CONST              21 (3000)
+
+353           LOAD_CONST              22 ('OPEN')
+
+354           LOAD_CONST              23 ('Gender-Neutral')
+
+355           LOAD_CONST              24 ('AI')
+
+350           LOAD_CONST              25 (('jee_main_rank', 'jee_advanced_rank', 'category', 'gender', 'quota'))
+              CALL_KW                  5
+              STORE_NAME              21 (sample)
+
+358           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              26 ('Total college-branch options:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              27 ('totalOptions')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+359           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              28 ('JEE Main rank:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              29 ('jeeMainRank')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+360           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              30 ('JEE Advanced rank:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              31 ('jeeAdvancedRank')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+361           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              32 ('Category:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              33 ('category')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+362           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              34 ('Gender:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              35 ('gender')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+363           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              36 ('Quota:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              37 ('quota')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+364           LOAD_NAME               22 (print)
+              PUSH_NULL
+              LOAD_CONST              38 ('Skipped due to missing rank:')
+              LOAD_NAME               21 (sample)
+              LOAD_CONST              39 ('skippedMissingRank')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+366           LOAD_NAME               19 (print_ranking)
+              PUSH_NULL
+
+367           LOAD_CONST              40 ('TOP 10 HISTORICAL-FIT OPTIONS')
+
+368           LOAD_NAME               21 (sample)
+              LOAD_CONST              41 ('admissionFitRanking')
+              BINARY_SUBSCR
+
+366           CALL                     2
+              POP_TOP
+
+371           LOAD_NAME               19 (print_ranking)
+              PUSH_NULL
+
+372           LOAD_CONST              42 ('TOP 10 SAFETY-RANKED OPTIONS')
+
+373           LOAD_NAME               21 (sample)
+              LOAD_CONST              43 ('safetyRanking')
+              BINARY_SUBSCR
+
+371           CALL                     2
+              POP_TOP
+              RETURN_CONST             1 (None)
+
+349   L1:     RETURN_CONST             1 (None)
+
+  ===== CODE: load_cutoff_data =====
+  Variables: ('file',)
+  Constants: (None, 'Cutoff data not found: ', 'r', 'utf-8', ('encoding',))
+  Names: ('DATA_FILE', 'exists', 'FileNotFoundError', 'open', 'json', 'load')
+  18           RESUME                   0
+
+  19           LOAD_GLOBAL              0 (DATA_FILE)
+               LOAD_ATTR                3 (exists + NULL|self)
+               CALL                     0
+               TO_BOOL
+               POP_JUMP_IF_TRUE        18 (to L1)
+
+  20           LOAD_GLOBAL              5 (FileNotFoundError + NULL)
+               LOAD_CONST               1 ('Cutoff data not found: ')
+               LOAD_GLOBAL              0 (DATA_FILE)
+               FORMAT_SIMPLE
+               BUILD_STRING             2
+               CALL                     1
+               RAISE_VARARGS            1
+
+  22   L1:     LOAD_GLOBAL              0 (DATA_FILE)
+               LOAD_ATTR                7 (open + NULL|self)
+               LOAD_CONST               2 ('r')
+               LOAD_CONST               3 ('utf-8')
+               LOAD_CONST               4 (('encoding',))
+               CALL_KW                  2
+               BEFORE_WITH
+       L2:     STORE_FAST               0 (file)
+
+  23           LOAD_GLOBAL              8 (json)
+               LOAD_ATTR               10 (load)
+               PUSH_NULL
+               LOAD_FAST                0 (file)
+               CALL                     1
+
+  22   L3:     SWAP                     2
+               LOAD_CONST               0 (None)
+               LOAD_CONST               0 (None)
+               LOAD_CONST               0 (None)
+               CALL                     2
+               POP_TOP
+               RETURN_VALUE
+       L4:     PUSH_EXC_INFO
+               WITH_EXCEPT_START
+               TO_BOOL
+               POP_JUMP_IF_TRUE         1 (to L5)
+               RERAISE                  2
+       L5:     POP_TOP
+       L6:     POP_EXCEPT
+               POP_TOP
+               POP_TOP
+               RETURN_CONST             0 (None)
+
+  --   L7:     COPY                     3
+               POP_EXCEPT
+               RERAISE                  1
+ExceptionTable:
+  L2 to L3 -> L4 [1] lasti
+  L4 to L6 -> L7 [3] lasti
+
+  ===== CODE: validate_student_rank =====
+  Variables: ('rank', 'field_name')
+  Constants: (None, 0, ' must be a positive integer or None.')
+  Names: ('isinstance', 'int', 'bool', 'ValueError')
+ 26           RESUME                   0
+
+ 27           LOAD_FAST                0 (rank)
+              POP_JUMP_IF_NOT_NONE     1 (to L1)
+
+ 28           RETURN_CONST             0 (None)
+
+ 31   L1:     LOAD_GLOBAL              1 (isinstance + NULL)
+              LOAD_FAST                0 (rank)
+              LOAD_GLOBAL              2 (int)
+              CALL                     2
+              TO_BOOL
+              POP_JUMP_IF_FALSE       27 (to L2)
+
+ 32           LOAD_GLOBAL              1 (isinstance + NULL)
+              LOAD_FAST                0 (rank)
+              LOAD_GLOBAL              4 (bool)
+              CALL                     2
+              TO_BOOL
+              POP_JUMP_IF_TRUE         6 (to L2)
+
+ 33           LOAD_FAST                0 (rank)
+              LOAD_CONST               1 (0)
+              COMPARE_OP              58 (bool(<=))
+              POP_JUMP_IF_FALSE       14 (to L3)
+
+ 35   L2:     LOAD_GLOBAL              7 (ValueError + NULL)
+
+ 36           LOAD_FAST                1 (field_name)
+              FORMAT_SIMPLE
+              LOAD_CONST               2 (' must be a positive integer or None.')
+              BUILD_STRING             2
+
+ 35           CALL                     1
+              RAISE_VARARGS            1
+
+ 33   L3:     RETURN_CONST             0 (None)
+
+  ===== CODE: calculate_rank_margin =====
+  Variables: ('student_rank', 'closing_rank')
+  Constants: (None, 0)
+  Names: ()
+ 40           RESUME                   0
+
+ 41           LOAD_FAST                1 (closing_rank)
+              LOAD_CONST               1 (0)
+              COMPARE_OP              58 (bool(<=))
+              POP_JUMP_IF_FALSE        1 (to L1)
+
+ 42           RETURN_CONST             0 (None)
+
+ 44   L1:     LOAD_FAST_LOAD_FAST     16 (closing_rank, student_rank)
+              BINARY_OP               10 (-)
+              LOAD_FAST                1 (closing_rank)
+              BINARY_OP               11 (/)
+              RETURN_VALUE
+
+  ===== CODE: classify_competitiveness =====
+  Variables: ('margin',)
+  Constants: (None, 'insufficient_data', 0.2, 'strong_historical_fit', 0, 'within_historical_closing_rank', -0.2, 'near_historical_closing_rank', 'beyond_historical_closing_rank')
+  Names: ()
+ 47           RESUME                   0
+
+ 48           LOAD_FAST                0 (margin)
+              POP_JUMP_IF_NOT_NONE     1 (to L1)
+
+ 49           RETURN_CONST             1 ('insufficient_data')
+
+ 51   L1:     LOAD_FAST                0 (margin)
+              LOAD_CONST               2 (0.2)
+              COMPARE_OP             188 (bool(>=))
+              POP_JUMP_IF_FALSE        1 (to L2)
+
+ 52           RETURN_CONST             3 ('strong_historical_fit')
+
+ 54   L2:     LOAD_FAST                0 (margin)
+              LOAD_CONST               4 (0)
+              COMPARE_OP             188 (bool(>=))
+              POP_JUMP_IF_FALSE        1 (to L3)
+
+ 55           RETURN_CONST             5 ('within_historical_closing_rank')
+
+ 57   L3:     LOAD_FAST                0 (margin)
+              LOAD_CONST               6 (-0.2)
+              COMPARE_OP             188 (bool(>=))
+              POP_JUMP_IF_FALSE        1 (to L4)
+
+ 58           RETURN_CONST             7 ('near_historical_closing_rank')
+
+ 60   L4:     RETURN_CONST             8 ('beyond_historical_closing_rank')
+
+  ===== CODE: calculate_cutoff_trend =====
+  Variables: ('yearly_records', 'years', 'first_rank', 'latest_rank')
+  Constants: (None, 2, 'insufficient_years', 0, 'closingRank', -1, 'closing_rank_increased', 'closing_rank_decreased', 'stable')
+  Names: ('sorted', 'keys', 'len')
+ 63           RESUME                   0
+
+ 64           LOAD_GLOBAL              1 (sorted + NULL)
+              LOAD_FAST                0 (yearly_records)
+              LOAD_ATTR                3 (keys + NULL|self)
+              CALL                     0
+              CALL                     1
+              STORE_FAST               1 (years)
+
+ 66           LOAD_GLOBAL              5 (len + NULL)
+              LOAD_FAST                1 (years)
+              CALL                     1
+              LOAD_CONST               1 (2)
+              COMPARE_OP              18 (bool(<))
+              POP_JUMP_IF_FALSE        1 (to L1)
+
+ 67           RETURN_CONST             2 ('insufficient_years')
+
+ 69   L1:     LOAD_FAST_LOAD_FAST      1 (yearly_records, years)
+              LOAD_CONST               3 (0)
+              BINARY_SUBSCR
+              BINARY_SUBSCR
+              LOAD_CONST               4 ('closingRank')
+              BINARY_SUBSCR
+              STORE_FAST               2 (first_rank)
+
+ 70           LOAD_FAST_LOAD_FAST      1 (yearly_records, years)
+              LOAD_CONST               5 (-1)
+              BINARY_SUBSCR
+              BINARY_SUBSCR
+              LOAD_CONST               4 ('closingRank')
+              BINARY_SUBSCR
+              STORE_FAST               3 (latest_rank)
+
+ 72           LOAD_FAST_LOAD_FAST     50 (latest_rank, first_rank)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE        1 (to L2)
+
+ 73           RETURN_CONST             6 ('closing_rank_increased')
+
+ 75   L2:     LOAD_FAST_LOAD_FAST     50 (latest_rank, first_rank)
+              COMPARE_OP              18 (bool(<))
+              POP_JUMP_IF_FALSE        1 (to L3)
+
+ 76           RETURN_CONST             7 ('closing_rank_decreased')
+
+ 78   L3:     RETURN_CONST             8 ('stable')
+
+  ===== CODE: get_normalized_weights =====
+  Variables: ('available_years', 'year', 'raw_weights', 'total', 'weight')
+  Constants: (None, 0)
+  Names: ('YEAR_WEIGHTS', 'get', 'sum', 'values', 'items')
+  81            RESUME                   0
+
+  84            LOAD_FAST                0 (available_years)
+                GET_ITER
+
+  82            LOAD_FAST_AND_CLEAR      1 (year)
+                SWAP                     2
+        L1:     BUILD_MAP                0
+                SWAP                     2
+
+  84            GET_ITER
+        L2:     FOR_ITER                26 (to L3)
+                STORE_FAST               1 (year)
+
+  83            LOAD_FAST                1 (year)
+                LOAD_GLOBAL              0 (YEAR_WEIGHTS)
+                LOAD_ATTR                3 (get + NULL|self)
+                LOAD_FAST                1 (year)
+                LOAD_CONST               1 (0)
+                CALL                     2
+                MAP_ADD                  2
+                JUMP_BACKWARD           28 (to L2)
+
+  84    L3:     END_FOR
+                POP_TOP
+
+  82    L4:     STORE_FAST               2 (raw_weights)
+                STORE_FAST               1 (year)
+
+  87            LOAD_GLOBAL              5 (sum + NULL)
+                LOAD_FAST                2 (raw_weights)
+                LOAD_ATTR                7 (values + NULL|self)
+                CALL                     0
+                CALL                     1
+                STORE_FAST               3 (total)
+
+  89            LOAD_FAST                3 (total)
+                LOAD_CONST               1 (0)
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE        2 (to L5)
+
+  90            BUILD_MAP                0
+                RETURN_VALUE
+
+  94    L5:     LOAD_FAST                2 (raw_weights)
+                LOAD_ATTR                9 (items + NULL|self)
+                CALL                     0
+                GET_ITER
+
+  92            LOAD_FAST_AND_CLEAR      1 (year)
+                LOAD_FAST_AND_CLEAR      4 (weight)
+                SWAP                     3
+        L6:     BUILD_MAP                0
+                SWAP                     2
+
+  94            GET_ITER
+        L7:     FOR_ITER                10 (to L8)
+                UNPACK_SEQUENCE          2
+                STORE_FAST_STORE_FAST   20 (year, weight)
+
+  93            LOAD_FAST_LOAD_FAST     20 (year, weight)
+                LOAD_FAST                3 (total)
+                BINARY_OP               11 (/)
+                MAP_ADD                  2
+                JUMP_BACKWARD           12 (to L7)
+
+  94    L8:     END_FOR
+                POP_TOP
+
+  92    L9:     SWAP                     3
+                STORE_FAST               4 (weight)
+                STORE_FAST               1 (year)
+                RETURN_VALUE
+
+  --   L10:     SWAP                     2
+                POP_TOP
+
+  82            SWAP                     2
+                STORE_FAST               1 (year)
+                RERAISE                  0
+
+  --   L11:     SWAP                     2
+                POP_TOP
+
+  92            SWAP                     3
+                STORE_FAST               4 (weight)
+                STORE_FAST               1 (year)
+                RERAISE                  0
+ExceptionTable:
+  L1 to L4 -> L10 [2]
+  L6 to L9 -> L11 [3]
+
+  ===== CODE: analyse_option =====
+  Variables: ('student_rank', 'yearly_records', 'available_years', 'normalized_weights', 'weighted_margin', 'weighted_closing_rank', 'total_weight', 'year_analysis', 'year', 'record', 'opening_rank', 'closing_rank', 'margin', 'weight', 'rank_status', 'average_margin', 'average_closing_rank', 'competitiveness_score', 'classification', 'safety_score')
+  Constants: (None, 0, 'openingRank', 'closingRank', 'better_than_historical_opening', 'within_historical_range', 'beyond_historical_closing', 4, ('year', 'openingRank', 'closingRank', 'rankMargin', 'rankStatus', 'weightUsed'), 'insufficient_data', 100, 2, 3, 'high', 'medium', 'limited', ('studentRank', 'yearsAvailable', 'yearsCount', 'dataCoverage', 'yearlyAnalysis', 'weightedRankMargin', 'safetyScore', 'competitivenessScore', 'competitiveness', 'cutoffTrend'))
+  Names: ('sorted', 'keys', 'get_normalized_weights', 'calculate_rank_margin', 'get', 'append', 'round', 'classify_competitiveness', 'len', 'calculate_cutoff_trend')
+ 98            RESUME                   0
+
+ 99            LOAD_GLOBAL              1 (sorted + NULL)
+               LOAD_FAST                1 (yearly_records)
+               LOAD_ATTR                3 (keys + NULL|self)
+               CALL                     0
+               CALL                     1
+               STORE_FAST               2 (available_years)
+
+100            LOAD_GLOBAL              5 (get_normalized_weights + NULL)
+               LOAD_FAST                2 (available_years)
+               CALL                     1
+               STORE_FAST               3 (normalized_weights)
+
+102            LOAD_CONST               1 (0)
+               STORE_FAST               4 (weighted_margin)
+
+103            LOAD_CONST               1 (0)
+               STORE_FAST               5 (weighted_closing_rank)
+
+104            LOAD_CONST               1 (0)
+               STORE_FAST               6 (total_weight)
+
+105            BUILD_LIST               0
+               STORE_FAST               7 (year_analysis)
+
+107            LOAD_FAST                2 (available_years)
+               GET_ITER
+       L1:     FOR_ITER               141 (to L8)
+               STORE_FAST               8 (year)
+
+108            LOAD_FAST_LOAD_FAST     24 (yearly_records, year)
+               BINARY_SUBSCR
+               STORE_FAST               9 (record)
+
+110            LOAD_FAST                9 (record)
+               LOAD_CONST               2 ('openingRank')
+               BINARY_SUBSCR
+               STORE_FAST              10 (opening_rank)
+
+111            LOAD_FAST                9 (record)
+               LOAD_CONST               3 ('closingRank')
+               BINARY_SUBSCR
+               STORE_FAST              11 (closing_rank)
+
+113            LOAD_GLOBAL              7 (calculate_rank_margin + NULL)
+
+114            LOAD_FAST                0 (student_rank)
+
+115            LOAD_FAST               11 (closing_rank)
+
+113            CALL                     2
+               STORE_FAST              12 (margin)
+
+118            LOAD_FAST                3 (normalized_weights)
+               LOAD_ATTR                9 (get + NULL|self)
+               LOAD_FAST                8 (year)
+               LOAD_CONST               1 (0)
+               CALL                     2
+               STORE_FAST              13 (weight)
+
+120            LOAD_FAST               12 (margin)
+               POP_JUMP_IF_NONE        24 (to L2)
+               LOAD_FAST               13 (weight)
+               LOAD_CONST               1 (0)
+               COMPARE_OP             148 (bool(>))
+               POP_JUMP_IF_FALSE       18 (to L2)
+
+121            LOAD_FAST_LOAD_FAST     76 (weighted_margin, margin)
+               LOAD_FAST               13 (weight)
+               BINARY_OP                5 (*)
+               BINARY_OP               13 (+=)
+               STORE_FAST               4 (weighted_margin)
+
+122            LOAD_FAST_LOAD_FAST     91 (weighted_closing_rank, closing_rank)
+               LOAD_FAST               13 (weight)
+               BINARY_OP                5 (*)
+               BINARY_OP               13 (+=)
+               STORE_FAST               5 (weighted_closing_rank)
+
+123            LOAD_FAST_LOAD_FAST    109 (total_weight, weight)
+               BINARY_OP               13 (+=)
+               STORE_FAST               6 (total_weight)
+
+125    L2:     LOAD_FAST_LOAD_FAST     10 (student_rank, opening_rank)
+               COMPARE_OP              18 (bool(<))
+               POP_JUMP_IF_FALSE        3 (to L3)
+
+126            LOAD_CONST               4 ('better_than_historical_opening')
+               STORE_FAST              14 (rank_status)
+               JUMP_FORWARD            10 (to L5)
+
+127    L3:     LOAD_FAST_LOAD_FAST     11 (student_rank, closing_rank)
+               COMPARE_OP              58 (bool(<=))
+               POP_JUMP_IF_FALSE        3 (to L4)
+
+128            LOAD_CONST               5 ('within_historical_range')
+               STORE_FAST              14 (rank_status)
+               JUMP_FORWARD             2 (to L5)
+
+130    L4:     LOAD_CONST               6 ('beyond_historical_closing')
+               STORE_FAST              14 (rank_status)
+
+132    L5:     LOAD_FAST                7 (year_analysis)
+               LOAD_ATTR               11 (append + NULL|self)
+
+133            LOAD_FAST                8 (year)
+
+134            LOAD_FAST               10 (opening_rank)
+
+135            LOAD_FAST               11 (closing_rank)
+
+138            LOAD_FAST               12 (margin)
+               POP_JUMP_IF_NONE        12 (to L6)
+
+137            LOAD_GLOBAL             13 (round + NULL)
+               LOAD_FAST               12 (margin)
+               LOAD_CONST               7 (4)
+               CALL                     2
+               JUMP_FORWARD             1 (to L7)
+
+139    L6:     LOAD_CONST               0 (None)
+
+141    L7:     LOAD_FAST               14 (rank_status)
+
+142            LOAD_GLOBAL             13 (round + NULL)
+               LOAD_FAST               13 (weight)
+               LOAD_CONST               7 (4)
+               CALL                     2
+
+132            LOAD_CONST               8 (('year', 'openingRank', 'closingRank', 'rankMargin', 'rankStatus', 'weightUsed'))
+               BUILD_CONST_KEY_MAP      6
+               CALL                     1
+               POP_TOP
+               JUMP_BACKWARD          143 (to L1)
+
+107    L8:     END_FOR
+               POP_TOP
+
+145            LOAD_FAST                6 (total_weight)
+               LOAD_CONST               1 (0)
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        9 (to L9)
+
+146            LOAD_CONST               0 (None)
+               STORE_FAST              15 (average_margin)
+
+147            LOAD_CONST               0 (None)
+               STORE_FAST              16 (average_closing_rank)
+
+148            LOAD_CONST               0 (None)
+               STORE_FAST              17 (competitiveness_score)
+
+149            LOAD_CONST               9 ('insufficient_data')
+               STORE_FAST              18 (classification)
+               JUMP_FORWARD            40 (to L10)
+
+152    L9:     LOAD_FAST_LOAD_FAST     70 (weighted_margin, total_weight)
+               BINARY_OP               11 (/)
+               STORE_FAST              15 (average_margin)
+
+153            LOAD_FAST_LOAD_FAST     86 (weighted_closing_rank, total_weight)
+               BINARY_OP               11 (/)
+               STORE_FAST              16 (average_closing_rank)
+
+156            LOAD_GLOBAL             13 (round + NULL)
+
+157            LOAD_CONST              10 (100)
+               LOAD_FAST               16 (average_closing_rank)
+               BINARY_OP                5 (*)
+
+158            LOAD_FAST               16 (average_closing_rank)
+               LOAD_FAST                0 (student_rank)
+               BINARY_OP                0 (+)
+
+157            BINARY_OP               11 (/)
+
+159            LOAD_CONST              11 (2)
+
+156            CALL                     2
+               STORE_FAST              17 (competitiveness_score)
+
+162            LOAD_GLOBAL             15 (classify_competitiveness + NULL)
+
+163            LOAD_FAST               15 (average_margin)
+
+162            CALL                     1
+               STORE_FAST              18 (classification)
+
+168   L10:     LOAD_FAST               15 (average_margin)
+               POP_JUMP_IF_NONE        15 (to L11)
+
+167            LOAD_GLOBAL             13 (round + NULL)
+               LOAD_FAST               15 (average_margin)
+               LOAD_CONST              10 (100)
+               BINARY_OP                5 (*)
+               LOAD_CONST              11 (2)
+               CALL                     2
+               JUMP_FORWARD             1 (to L12)
+
+169   L11:     LOAD_CONST               0 (None)
+
+166   L12:     STORE_FAST              19 (safety_score)
+
+173            LOAD_FAST                0 (student_rank)
+
+174            LOAD_FAST                2 (available_years)
+
+175            LOAD_GLOBAL             17 (len + NULL)
+               LOAD_FAST                2 (available_years)
+               CALL                     1
+
+177            LOAD_GLOBAL             17 (len + NULL)
+               LOAD_FAST                2 (available_years)
+               CALL                     1
+               LOAD_CONST              12 (3)
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        2 (to L13)
+               LOAD_CONST              13 ('high')
+               JUMP_FORWARD            18 (to L15)
+
+178   L13:     LOAD_GLOBAL             17 (len + NULL)
+               LOAD_FAST                2 (available_years)
+               CALL                     1
+               LOAD_CONST              11 (2)
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        2 (to L14)
+               LOAD_CONST              14 ('medium')
+               JUMP_FORWARD             1 (to L15)
+
+179   L14:     LOAD_CONST              15 ('limited')
+
+181   L15:     LOAD_FAST                7 (year_analysis)
+
+184            LOAD_FAST               15 (average_margin)
+               POP_JUMP_IF_NONE        12 (to L16)
+
+183            LOAD_GLOBAL             13 (round + NULL)
+               LOAD_FAST               15 (average_margin)
+               LOAD_CONST               7 (4)
+               CALL                     2
+               JUMP_FORWARD             1 (to L17)
+
+185   L16:     LOAD_CONST               0 (None)
+
+187   L17:     LOAD_FAST               19 (safety_score)
+
+188            LOAD_FAST               17 (competitiveness_score)
+
+189            LOAD_FAST               18 (classification)
+
+190            LOAD_GLOBAL             19 (calculate_cutoff_trend + NULL)
+               LOAD_FAST                1 (yearly_records)
+               CALL                     1
+
+172            LOAD_CONST              16 (('studentRank', 'yearsAvailable', 'yearsCount', 'dataCoverage', 'yearlyAnalysis', 'weightedRankMargin', 'safetyScore', 'competitivenessScore', 'competitiveness', 'cutoffTrend'))
+               BUILD_CONST_KEY_MAP     10
+               RETURN_VALUE
+
+  ===== CODE: analyse_cutoffs =====
+  Variables: ('jee_main_rank', 'jee_advanced_rank', 'category', 'gender', 'quota', 'data', 'grouped', 'skipped_missing_rank', 'record', 'exam', 'student_rank', 'key', 'results', 'yearly_records', 'institute', 'branch', 'record_quota', 'record_category', 'record_gender', 'analysis', 'admission_fit_results', 'safety_results')
+  Constants: (None, 'JEE Main rank', 'JEE Advanced rank', 'At least one JEE rank must be provided.', 0, 'category', 'gender', 'quota', 'exam', 'JEE_ADVANCED', 'JEE_MAIN', 1, 'institute', 'branch', 'year', ('institute', 'branch', 'exam', 'quota', 'category', 'gender'), <code object <lambda> at 0x00000179305E1830, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 286>, True, ('key', 'reverse'), <code object <lambda> at 0x000001793045F330, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 297>, 'Historical-fit index based on weighted closing ranks. It is not an admission probability or guarantee.', ('success', 'jeeMainRank', 'jeeAdvancedRank', 'category', 'gender', 'quota', 'totalOptions', 'skippedMissingRank', 'weighting', 'scoreDescription', 'safetyRanking', 'admissionFitRanking'))
+  Names: ('validate_student_rank', 'ValueError', 'load_cutoff_data', 'defaultdict', 'dict', 'casefold', 'get', 'items', 'analyse_option', 'append', 'sorted', 'len', 'YEAR_WEIGHTS')
+194            RESUME                   0
+
+202            LOAD_GLOBAL              1 (validate_student_rank + NULL)
+               LOAD_FAST                0 (jee_main_rank)
+               LOAD_CONST               1 ('JEE Main rank')
+               CALL                     2
+               POP_TOP
+
+203            LOAD_GLOBAL              1 (validate_student_rank + NULL)
+               LOAD_FAST                1 (jee_advanced_rank)
+               LOAD_CONST               2 ('JEE Advanced rank')
+               CALL                     2
+               POP_TOP
+
+205            LOAD_FAST                0 (jee_main_rank)
+               POP_JUMP_IF_NOT_NONE    14 (to L1)
+               LOAD_FAST                1 (jee_advanced_rank)
+               POP_JUMP_IF_NOT_NONE    11 (to L1)
+
+206            LOAD_GLOBAL              3 (ValueError + NULL)
+
+207            LOAD_CONST               3 ('At least one JEE rank must be provided.')
+
+206            CALL                     1
+               RAISE_VARARGS            1
+
+210    L1:     LOAD_FAST                5 (data)
+               POP_JUMP_IF_NOT_NONE    10 (to L2)
+
+211            LOAD_GLOBAL              5 (load_cutoff_data + NULL)
+               CALL                     0
+               STORE_FAST               5 (data)
+
+213    L2:     LOAD_GLOBAL              7 (defaultdict + NULL)
+               LOAD_GLOBAL              8 (dict)
+               CALL                     1
+               STORE_FAST               6 (grouped)
+
+214            LOAD_CONST               4 (0)
+               STORE_FAST               7 (skipped_missing_rank)
+
+216            LOAD_FAST                5 (data)
+               GET_ITER
+       L3:     FOR_ITER               200 (to L11)
+               STORE_FAST               8 (record)
+
+217            LOAD_FAST                8 (record)
+               LOAD_CONST               5 ('category')
+               BINARY_SUBSCR
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               LOAD_FAST                2 (category)
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               COMPARE_OP             119 (bool(!=))
+               POP_JUMP_IF_FALSE        2 (to L4)
+
+218            JUMP_BACKWARD           42 (to L3)
+
+220    L4:     LOAD_FAST                8 (record)
+               LOAD_CONST               6 ('gender')
+               BINARY_SUBSCR
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               LOAD_FAST                3 (gender)
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               COMPARE_OP             119 (bool(!=))
+               POP_JUMP_IF_FALSE        2 (to L5)
+
+221            JUMP_BACKWARD           81 (to L3)
+
+223    L5:     LOAD_FAST                8 (record)
+               LOAD_CONST               7 ('quota')
+               BINARY_SUBSCR
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               LOAD_FAST                4 (quota)
+               LOAD_ATTR               11 (casefold + NULL|self)
+               CALL                     0
+               COMPARE_OP             119 (bool(!=))
+               POP_JUMP_IF_FALSE        2 (to L6)
+
+224            JUMP_BACKWARD          120 (to L3)
+
+226    L6:     LOAD_FAST                8 (record)
+               LOAD_ATTR               13 (get + NULL|self)
+               LOAD_CONST               8 ('exam')
+               CALL                     1
+               STORE_FAST               9 (exam)
+
+228            LOAD_FAST                9 (exam)
+               LOAD_CONST               9 ('JEE_ADVANCED')
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        3 (to L7)
+
+229            LOAD_FAST                1 (jee_advanced_rank)
+               STORE_FAST              10 (student_rank)
+               JUMP_FORWARD            11 (to L9)
+
+230    L7:     LOAD_FAST                9 (exam)
+               LOAD_CONST              10 ('JEE_MAIN')
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        3 (to L8)
+
+231            LOAD_FAST                0 (jee_main_rank)
+               STORE_FAST              10 (student_rank)
+               JUMP_FORWARD             2 (to L9)
+
+234    L8:     JUMP_BACKWARD          157 (to L3)
+
+236    L9:     LOAD_FAST               10 (student_rank)
+               POP_JUMP_IF_NOT_NONE     7 (to L10)
+
+237            LOAD_FAST                7 (skipped_missing_rank)
+               LOAD_CONST              11 (1)
+               BINARY_OP               13 (+=)
+               STORE_FAST               7 (skipped_missing_rank)
+
+238            JUMP_BACKWARD          167 (to L3)
+
+241   L10:     LOAD_FAST                8 (record)
+               LOAD_CONST              12 ('institute')
+               BINARY_SUBSCR
+
+242            LOAD_FAST                8 (record)
+               LOAD_CONST              13 ('branch')
+               BINARY_SUBSCR
+
+243            LOAD_FAST                8 (record)
+               LOAD_CONST               7 ('quota')
+               BINARY_SUBSCR
+
+244            LOAD_FAST                8 (record)
+               LOAD_CONST               5 ('category')
+               BINARY_SUBSCR
+
+245            LOAD_FAST                8 (record)
+               LOAD_CONST               6 ('gender')
+               BINARY_SUBSCR
+
+246            LOAD_FAST                9 (exam)
+
+240            BUILD_TUPLE              6
+               STORE_FAST              11 (key)
+
+249            LOAD_FAST_LOAD_FAST    134 (record, grouped)
+               LOAD_FAST               11 (key)
+               BINARY_SUBSCR
+               LOAD_FAST                8 (record)
+               LOAD_CONST              14 ('year')
+               BINARY_SUBSCR
+               STORE_SUBSCR
+               JUMP_BACKWARD          202 (to L3)
+
+216   L11:     END_FOR
+               POP_TOP
+
+251            BUILD_LIST               0
+               STORE_FAST              12 (results)
+
+253            LOAD_FAST                6 (grouped)
+               LOAD_ATTR               15 (items + NULL|self)
+               CALL                     0
+               GET_ITER
+      L12:     FOR_ITER                62 (to L15)
+               UNPACK_SEQUENCE          2
+               STORE_FAST_STORE_FAST  189 (key, yearly_records)
+
+261            LOAD_FAST               11 (key)
+
+254            UNPACK_SEQUENCE          6
+
+255            STORE_FAST              14 (institute)
+
+256            STORE_FAST              15 (branch)
+
+257            STORE_FAST              16 (record_quota)
+
+258            STORE_FAST              17 (record_category)
+
+259            STORE_FAST              18 (record_gender)
+
+260            STORE_FAST               9 (exam)
+
+265            LOAD_FAST                9 (exam)
+               LOAD_CONST               9 ('JEE_ADVANCED')
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        2 (to L13)
+
+264            LOAD_FAST                1 (jee_advanced_rank)
+               JUMP_FORWARD             1 (to L14)
+
+266   L13:     LOAD_FAST                0 (jee_main_rank)
+
+263   L14:     STORE_FAST              10 (student_rank)
+
+269            LOAD_GLOBAL             17 (analyse_option + NULL)
+
+270            LOAD_FAST               10 (student_rank)
+
+271            LOAD_FAST               13 (yearly_records)
+
+269            CALL                     2
+               STORE_FAST              19 (analysis)
+
+274            LOAD_FAST               12 (results)
+               LOAD_ATTR               19 (append + NULL|self)
+
+275            LOAD_FAST               14 (institute)
+
+276            LOAD_FAST               15 (branch)
+
+277            LOAD_FAST                9 (exam)
+
+278            LOAD_FAST               16 (record_quota)
+
+279            LOAD_FAST               17 (record_category)
+
+280            LOAD_FAST               18 (record_gender)
+
+274            LOAD_CONST              15 (('institute', 'branch', 'exam', 'quota', 'category', 'gender'))
+               BUILD_CONST_KEY_MAP      6
+
+281            LOAD_FAST               19 (analysis)
+
+274            DICT_UPDATE              1
+               CALL                     1
+               POP_TOP
+               JUMP_BACKWARD           64 (to L12)
+
+253   L15:     END_FOR
+               POP_TOP
+
+284            LOAD_GLOBAL             21 (sorted + NULL)
+
+285            LOAD_FAST               12 (results)
+
+286            LOAD_CONST              16 (<code object <lambda> at 0x00000179305E1830, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 286>)
+               MAKE_FUNCTION
+
+292            LOAD_CONST              17 (True)
+
+284            LOAD_CONST              18 (('key', 'reverse'))
+               CALL_KW                  3
+               STORE_FAST              20 (admission_fit_results)
+
+295            LOAD_GLOBAL             21 (sorted + NULL)
+
+296            LOAD_FAST               12 (results)
+
+297            LOAD_CONST              19 (<code object <lambda> at 0x000001793045F330, file "C:\Users\asritha\OneDrive\CollegeCompass_Project\college-compass\josaa-api\cutoff_analysis.py", line 297>)
+               MAKE_FUNCTION
+
+303            LOAD_CONST              17 (True)
+
+295            LOAD_CONST              18 (('key', 'reverse'))
+               CALL_KW                  3
+               STORE_FAST              21 (safety_results)
+
+307            LOAD_CONST              17 (True)
+
+308            LOAD_FAST                0 (jee_main_rank)
+
+309            LOAD_FAST                1 (jee_advanced_rank)
+
+310            LOAD_FAST                2 (category)
+
+311            LOAD_FAST                3 (gender)
+
+312            LOAD_FAST                4 (quota)
+
+313            LOAD_GLOBAL             23 (len + NULL)
+               LOAD_FAST               12 (results)
+               CALL                     1
+
+314            LOAD_FAST                7 (skipped_missing_rank)
+
+315            LOAD_GLOBAL             24 (YEAR_WEIGHTS)
+
+317            LOAD_CONST              20 ('Historical-fit index based on weighted closing ranks. It is not an admission probability or guarantee.')
+
+320            LOAD_FAST               21 (safety_results)
+
+321            LOAD_FAST               20 (admission_fit_results)
+
+306            LOAD_CONST              21 (('success', 'jeeMainRank', 'jeeAdvancedRank', 'category', 'gender', 'quota', 'totalOptions', 'skippedMissingRank', 'weighting', 'scoreDescription', 'safetyRanking', 'admissionFitRanking'))
+               BUILD_CONST_KEY_MAP     12
+               RETURN_VALUE
+
+    ===== CODE: <lambda> =====
+    Variables: ('item',)
+    Constants: (None, 'competitivenessScore', -1)
+    Names: ()
+286           RESUME                   0
+
+287           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('competitivenessScore')
+              BINARY_SUBSCR
+              LOAD_CONST               0 (None)
+              IS_OP                    1
+
+289           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('competitivenessScore')
+              BINARY_SUBSCR
+              POP_JUMP_IF_NONE         6 (to L1)
+
+288           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('competitivenessScore')
+              BINARY_SUBSCR
+
+286           BUILD_TUPLE              2
+              RETURN_VALUE
+
+290   L1:     LOAD_CONST               2 (-1)
+
+286           BUILD_TUPLE              2
+              RETURN_VALUE
+
+    ===== CODE: <lambda> =====
+    Variables: ('item',)
+    Constants: (None, 'safetyScore', '-inf')
+    Names: ('float',)
+297           RESUME                   0
+
+298           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('safetyScore')
+              BINARY_SUBSCR
+              LOAD_CONST               0 (None)
+              IS_OP                    1
+
+300           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('safetyScore')
+              BINARY_SUBSCR
+              POP_JUMP_IF_NONE         6 (to L1)
+
+299           LOAD_FAST                0 (item)
+              LOAD_CONST               1 ('safetyScore')
+              BINARY_SUBSCR
+
+297           BUILD_TUPLE              2
+              RETURN_VALUE
+
+301   L1:     LOAD_GLOBAL              1 (float + NULL)
+              LOAD_CONST               2 ('-inf')
+              CALL                     1
+
+297           BUILD_TUPLE              2
+              RETURN_VALUE
+
+  ===== CODE: print_ranking =====
+  Variables: ('title', 'options', 'limit', 'index', 'item', 'year_data')
+  Constants: (None, '\n', '=', 1, ('start',), '. ', 'institute', '   Branch:', 'branch', '   Exam:', 'exam', '   Student rank used:', 'studentRank', '   Safety score:', 'safetyScore', '   Admission-fit score:', 'competitivenessScore', '   Classification:', 'competitiveness', '   Data coverage:', 'dataCoverage', '   Years:', 'yearsAvailable', '   Trend:', 'cutoffTrend', 'yearlyAnalysis', '   ', 'year', ': Opening = ', 'openingRank', ', Closing = ', 'closingRank')
+  Names: ('print', 'len', 'enumerate')
+325           RESUME                   0
+
+326           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST               1 ('\n')
+              LOAD_FAST                0 (title)
+              FORMAT_SIMPLE
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+327           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST               2 ('=')
+              LOAD_GLOBAL              3 (len + NULL)
+              LOAD_FAST                0 (title)
+              CALL                     1
+              BINARY_OP                5 (*)
+              CALL                     1
+              POP_TOP
+
+329           LOAD_GLOBAL              5 (enumerate + NULL)
+              LOAD_FAST                1 (options)
+              LOAD_CONST               0 (None)
+              LOAD_FAST                2 (limit)
+              BINARY_SLICE
+              LOAD_CONST               3 (1)
+              LOAD_CONST               4 (('start',))
+              CALL_KW                  2
+              GET_ITER
+      L1:     FOR_ITER               201 (to L4)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   52 (index, item)
+
+330           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST               1 ('\n')
+              LOAD_FAST                3 (index)
+              FORMAT_SIMPLE
+              LOAD_CONST               5 ('. ')
+              LOAD_FAST                4 (item)
+              LOAD_CONST               6 ('institute')
+              BINARY_SUBSCR
+              FORMAT_SIMPLE
+              BUILD_STRING             4
+              CALL                     1
+              POP_TOP
+
+331           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST               7 ('   Branch:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST               8 ('branch')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+332           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST               9 ('   Exam:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              10 ('exam')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+333           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              11 ('   Student rank used:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              12 ('studentRank')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+334           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              13 ('   Safety score:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              14 ('safetyScore')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+335           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              15 ('   Admission-fit score:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              16 ('competitivenessScore')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+336           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              17 ('   Classification:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              18 ('competitiveness')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+337           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              19 ('   Data coverage:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              20 ('dataCoverage')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+338           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              21 ('   Years:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              22 ('yearsAvailable')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+339           LOAD_GLOBAL              1 (print + NULL)
+              LOAD_CONST              23 ('   Trend:')
+              LOAD_FAST                4 (item)
+              LOAD_CONST              24 ('cutoffTrend')
+              BINARY_SUBSCR
+              CALL                     2
+              POP_TOP
+
+341           LOAD_FAST                4 (item)
+              LOAD_CONST              25 ('yearlyAnalysis')
+              BINARY_SUBSCR
+              GET_ITER
+      L2:     FOR_ITER                32 (to L3)
+              STORE_FAST               5 (year_data)
+
+342           LOAD_GLOBAL              1 (print + NULL)
+
+343           LOAD_CONST              26 ('   ')
+              LOAD_FAST                5 (year_data)
+              LOAD_CONST              27 ('year')
+              BINARY_SUBSCR
+              FORMAT_SIMPLE
+              LOAD_CONST              28 (': Opening = ')
+
+344           LOAD_FAST                5 (year_data)
+              LOAD_CONST              29 ('openingRank')
+              BINARY_SUBSCR
+              FORMAT_SIMPLE
+              LOAD_CONST              30 (', Closing = ')
+
+345           LOAD_FAST                5 (year_data)
+              LOAD_CONST              31 ('closingRank')
+              BINARY_SUBSCR
+              FORMAT_SIMPLE
+
+343           BUILD_STRING             6
+
+342           CALL                     1
+              POP_TOP
+              JUMP_BACKWARD           34 (to L2)
+
+341   L3:     END_FOR
+              POP_TOP
+              JUMP_BACKWARD          203 (to L1)
+
+329   L4:     END_FOR
+              POP_TOP
+              RETURN_CONST             0 (None)
