@@ -179,3 +179,266 @@
         margin-left: auto;
     }
 }
+
+/* College initials/logo */
+.college-logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 15px;
+    font-weight: 800;
+    border: 1px solid #dbeafe;
+}
+
+/* College details */
+.recommendation-card {
+    gap: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.recommendation-card:hover {
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.recommendation-details h3 {
+    color: #172033;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.recommendation-details>p {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* Eligibility */
+.eligibility-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-width: 105px;
+}
+
+.eligibility-heading {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.eligibility-badge {
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.eligibility-high {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.eligibility-medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.eligibility-low {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 650px) {
+    .eligibility-section {
+        margin-left: auto;
+    }
+
+    .recommendation-card {
+        gap: 12px;
+    }
+
+    .college-logo {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+    }
+}
+
+.recommendation-branch {
+    color: #64748b;
+    font-size: 14px;
+    margin: 5px 0 12px;
+    line-height: 1.5;
+}
+
+.recommendation-branch {
+    color: #64748b;
+    font-size: 14px;
+    margin: 5px 0 12px;
+    line-height: 1.5;
+}
+
+.recommendation-notice {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    background: #eff6ff;
+    color: #1e40af;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.recommendation-error {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    background: #fef2f2;
+    color: #b91c1c;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.eligibility-high {
+    color: #15803d;
+}
+
+.eligibility-moderate {
+    color: #b45309;
+}
+
+.eligibility-low {
+    color: #dc2626;
+}
+
+.eligibility-unavailable {
+    color: #64748b;
+}
+
+/* Additional recommendation metrics */
+
+.recommendation-extra-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(110px, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.recommendation-metric-box {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.metric-label {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.recommendation-metric-box strong {
+    color: #172033;
+    font-size: 15px;
+}
+
+.trend-improving {
+    color: #15803d !important;
+}
+
+.trend-stable {
+    color: #2563eb !important;
+}
+
+.trend-worsening {
+    color: #dc2626 !important;
+}
+
+.recommendation-group {
+    margin-top: 14px;
+}
+
+.group-ambitious,
+.group-attainable {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.group-ambitious {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.group-attainable {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+@media (max-width: 850px) {
+    .recommendation-extra-metrics {
+        grid-template-columns: repeat(2, minmax(110px, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+    .recommendation-extra-metrics {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .recommendation-metric-box {
+        padding: 9px;
+    }
+}
+
+.recommendation-error {
+    background: #fff1f0;
+    border: 1px solid #f5c2c0;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 16px 0;
+    color: #9f2929;
+}
+
+.recommendation-error strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.recommendation-error p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.recommendation-empty {
+    text-align: center;
+    padding: 40px 24px;
+    margin: 20px 0;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.recommendation-empty h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: #1e293b;
+}
+
+.recommendation-empty p {
+    max-width: 550px;
+    margin: 8px auto;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}

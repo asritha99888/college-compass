@@ -3,7 +3,7 @@ const cors = require("cors");
 
 const cutoffRoutes = require("./routes/cutoffRoutes");
 const cutoffController = require("./controllers/cutoffController");
-
+const recommendationRoutes = require("./routes/recommendationRoutes");
 const app = express();
 
 const PORT = 5001;
@@ -11,7 +11,9 @@ const PORT = 5001;
 // Middleware
 app.use(cors());
 app.use(express.json());
-
+// API routes
+app.use("/api", cutoffRoutes);
+app.use("/api", recommendationRoutes);
 // Home route
 app.get("/", (req, res) => {
     res.json({
