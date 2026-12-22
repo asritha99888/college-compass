@@ -281,9 +281,13 @@ function isQuotaEligible(record, studentState, rules) {
 
     return true;
 }
-
 function getCompetitiveness(hfr, validYears) {
-    if (validYears < 2) {
+    if (
+        validYears === 0 ||
+        hfr === null ||
+        hfr === undefined ||
+        !Number.isFinite(hfr)
+    ) {
         return "insufficient_data";
     }
 
@@ -484,10 +488,8 @@ async function generateRecommendations(profile, filters = {}) {
             reputation
         });
     }
-
-    // One result per institute + branch.
-    // Prefer HFR, then comparable years, then reputation.
-    const bestByBranch = new Map();
+    // Group all eligible seat comparisons under one institute + branch.
+    const groupedByBranch = new Map();
 
     for (const item of evaluated) {
         const key = [
@@ -495,52 +497,88 @@ async function generateRecommendations(profile, filters = {}) {
             normalize(item.branch)
         ].join("|");
 
-        const existing = bestByBranch.get(key);
-
-        const score = item.hfr ?? -1;
-        const existingScore = existing?.hfr ?? -1;
-
-        const reputationScore = item.reputation?.reputationScore ?? -1;
-        const existingReputation =
-            existing?.reputation?.reputationScore ?? -1;
-
-        const isBetter =
-            !existing ||
-            score > existingScore ||
-            (
-                score === existingScore &&
-                item.validYearCount > existing.validYearCount
-            ) ||
-            (
-                score === existingScore &&
-                item.validYearCount === existing.validYearCount &&
-                reputationScore > existingReputation
-            );
-
-        if (isBetter) {
-            bestByBranch.set(key, item);
+        if (!groupedByBranch.has(key)) {
+            groupedByBranch.set(key, []);
         }
+
+        groupedByBranch.get(key).push(item);
     }
 
+    // JoSAA-style display priority:
+    // OPEN before the candidate's own reserved category.
+    // Female-only before Gender-Neutral within each category.
+    function getSeatPriority(item) {
+        const categoryPriority = item.category === "OPEN" ? 0 : 1;
 
-    const recommendations = [...bestByBranch.values()].map(item => {
-        let recommendationGroup;
+        const genderPriority =
+            item.gender === "Female-only (including Supernumerary)"
+                ? 0
+                : 1;
 
-        if (item.validYearCount < 2) {
-            recommendationGroup = "ambitious";
-        } else if (item.hfr >= 70) {
-            recommendationGroup = "historically_attainable";
-        } else {
-            recommendationGroup = "ambitious";
-        }
+        return [categoryPriority, genderPriority];
+    }
 
-        return {
-            ...item,
+    function compareSeatPriority(a, b) {
+        const priorityA = getSeatPriority(a);
+        const priorityB = getSeatPriority(b);
+
+        return (
+            priorityA[0] - priorityB[0] ||
+            priorityA[1] - priorityB[1] ||
+            a.quota.localeCompare(b.quota)
+        );
+    }
+
+    // Choose the best comparison for the main card.
+    // Preserve all other comparisons in seatComparisons.
+    const recommendations = [];
+
+    for (const comparisons of groupedByBranch.values()) {
+        comparisons.sort((a, b) => {
+            // Prefer higher HFR.
+            const hfrA = a.hfr ?? -1;
+            const hfrB = b.hfr ?? -1;
+
+            if (hfrA !== hfrB) {
+                return hfrB - hfrA;
+            }
+
+            // Then prefer more available historical years.
+            if (a.validYearCount !== b.validYearCount) {
+                return b.validYearCount - a.validYearCount;
+            }
+
+            // Then prefer JoSAA seat priority.
+            return compareSeatPriority(a, b);
+        });
+
+        const best = comparisons[0];
+
+        const seatComparisons = [...comparisons].sort(
+            compareSeatPriority
+        );
+
+        const recommendationGroup =
+            best.validYearCount === 0 || best.hfr === null
+                ? "ambitious"
+                : best.hfr >= 70
+                    ? "historically_attainable"
+                    : "ambitious";
+
+        recommendations.push({
+            ...best,
+
             recommendationGroup,
+
+            // Preserve every eligible seat comparison.
+            seatComparisons,
+
+            seatComparisonCount: seatComparisons.length,
+
             combinedReputation: null,
             combinedReputationStatus: "unavailable_branch_data"
-        };
-    });
+        });
+    }
 
     recommendations.sort((a, b) => {
         // Ambitious recommendations first.
@@ -552,11 +590,19 @@ async function generateRecommendations(profile, filters = {}) {
         const aScore = a.reputation?.reputationScore;
         const bScore = b.reputation?.reputationScore;
 
-        const aAvailable = Number.isFinite(aScore);
-        const bAvailable = Number.isFinite(bScore);
+        const aAvailable =
+            aScore !== null &&
+            aScore !== undefined &&
+            aScore !== "" &&
+            Number.isFinite(Number(aScore));
 
+        const bAvailable =
+            bScore !== null &&
+            bScore !== undefined &&
+            bScore !== "" &&
+            Number.isFinite(Number(bScore));
         if (aAvailable && bAvailable) {
-            return bScore - aScore;
+            return Number(bScore) - Number(aScore);
         }
 
         if (aAvailable) return -1;

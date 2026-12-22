@@ -4,7 +4,7 @@
 }
 
 .recommendations-heading {
-    margin-bottom: 32px;
+    margin-bottom: 30px;
 }
 
 .recommendations-eyebrow {
@@ -21,7 +21,7 @@
 
 .recommendations-heading>p:last-child {
     color: #64748b;
-    line-height: 1.5;
+    line-height: 1.6;
 }
 
 .recommendations-toolbar {
@@ -29,7 +29,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
 .recommendations-toolbar h2 {
@@ -43,7 +43,12 @@
     margin: 0;
 }
 
-.recommendation-edit-btn,
+.recommendation-edit-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
 .recommendation-edit-actions button {
     padding: 10px 17px;
     border: 1px solid #dbe2ea;
@@ -53,31 +58,41 @@
     font-weight: 600;
 }
 
-.recommendation-edit-actions {
-    display: flex;
-    gap: 10px;
-}
-
+.recommendation-edit-actions button.primary,
 .recommendation-edit-actions button:last-child {
     background: #1d4ed8;
     border-color: #1d4ed8;
     color: #fff;
 }
 
+.recommendation-edit-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
 .recommendation-list {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 18px;
 }
 
 .recommendation-card {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 20px;
+    padding: 22px;
     background: #fff;
     border: 1px solid #e2e8f0;
-    border-radius: 12px;
+    border-radius: 14px;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.recommendation-card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+}
+
+.recommendation-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
 }
 
 .recommendation-rank {
@@ -97,23 +112,70 @@
     min-width: 0;
 }
 
-.recommendation-details h3 {
-    margin: 0 0 7px;
-    font-size: 17px;
+.recommendation-title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
 }
 
-.recommendation-details>p {
+.recommendation-institute-type {
+    display: block;
+    margin-bottom: 4px;
     color: #64748b;
-    margin: 0 0 13px;
-    font-size: 14px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
 }
 
-.recommendation-metrics {
+.recommendation-details h3 {
+    margin: 0;
+    color: #172033;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.recommendation-campus {
+    margin-top: 7px;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.recommendation-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 9px 18px;
+    margin-top: 14px;
     color: #64748b;
     font-size: 12px;
+}
+
+.recommendation-meta strong {
+    color: #334155;
+}
+
+.group-ambitious,
+.group-attainable {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.group-ambitious {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.group-attainable {
+    background: #ecfdf5;
+    color: #047857;
 }
 
 .recommendation-actions {
@@ -136,169 +198,68 @@
     cursor: not-allowed;
 }
 
-.recommendation-empty {
-    padding: 45px 20px;
-    text-align: center;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    background: #fff;
+/* Main historical analysis */
+
+.recommendation-analysis {
+    margin-top: 22px;
 }
 
-.recommendation-empty p,
-.recommendation-note {
-    color: #64748b;
-    font-size: 13px;
-    line-height: 1.5;
-}
-
-.recommendation-note {
-    margin-top: 20px;
-    text-align: right;
-}
-
-@media (max-width: 650px) {
-    .recommendations-page {
-        padding: 18px;
-    }
-
-    .recommendations-toolbar {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .recommendation-card {
-        align-items: flex-start;
-        flex-wrap: wrap;
-    }
-
-    .recommendation-details {
-        flex-basis: calc(100% - 60px);
-    }
-
-    .recommendation-actions {
-        margin-left: auto;
-    }
-}
-
-/* College initials/logo */
-.college-logo {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-    display: grid;
-    place-items: center;
-    border-radius: 12px;
-    background: #eff6ff;
-    color: #1d4ed8;
-    font-size: 15px;
-    font-weight: 800;
+.analysis-primary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px;
     border: 1px solid #dbeafe;
+    background: #f8faff;
+    border-radius: 11px;
 }
 
-/* College details */
-.recommendation-card {
-    gap: 16px;
-    transition: box-shadow 0.2s ease;
+.analysis-primary>div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
 }
 
-.recommendation-card:hover {
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+.metric-label {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
-.recommendation-details h3 {
-    color: #172033;
-    font-size: 16px;
-    line-height: 1.4;
+.analysis-primary strong {
+    font-size: 23px;
 }
 
-.recommendation-details>p {
-    margin-bottom: 0;
+.analysis-primary p {
+    max-width: 580px;
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
     line-height: 1.5;
 }
 
-/* Eligibility */
-.eligibility-section {
+.analysis-hfr-count {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 7px;
     min-width: 105px;
+    padding-left: 18px;
+    border-left: 1px solid #dbe2ea;
+    text-align: center;
 }
 
-.eligibility-heading {
+.analysis-hfr-count strong {
+    color: #1d4ed8;
+    font-size: 21px;
+}
+
+.analysis-hfr-count span {
     color: #64748b;
     font-size: 11px;
-    font-weight: 600;
-}
-
-.eligibility-badge {
-    padding: 7px 15px;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: 700;
-}
-
-.eligibility-high {
-    background: #dcfce7;
-    color: #166534;
-}
-
-.eligibility-medium {
-    background: #fef3c7;
-    color: #92400e;
-}
-
-.eligibility-low {
-    background: #fee2e2;
-    color: #991b1b;
-}
-
-@media (max-width: 650px) {
-    .eligibility-section {
-        margin-left: auto;
-    }
-
-    .recommendation-card {
-        gap: 12px;
-    }
-
-    .college-logo {
-        width: 42px;
-        height: 42px;
-        min-width: 42px;
-    }
-}
-
-.recommendation-branch {
-    color: #64748b;
-    font-size: 14px;
-    margin: 5px 0 12px;
-    line-height: 1.5;
-}
-
-.recommendation-branch {
-    color: #64748b;
-    font-size: 14px;
-    margin: 5px 0 12px;
-    line-height: 1.5;
-}
-
-.recommendation-notice {
-    padding: 12px 16px;
-    margin-bottom: 18px;
-    background: #eff6ff;
-    color: #1e40af;
-    border-radius: 8px;
-    font-size: 13px;
-}
-
-.recommendation-error {
-    padding: 12px 16px;
-    margin-bottom: 18px;
-    background: #fef2f2;
-    color: #b91c1c;
-    border-radius: 8px;
-    font-size: 13px;
+    line-height: 1.4;
 }
 
 .eligibility-high {
@@ -317,34 +278,36 @@
     color: #64748b;
 }
 
-/* Additional recommendation metrics */
-
-.recommendation-extra-metrics {
+.recommendation-metric-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(110px, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
-    margin-top: 18px;
+    margin-top: 12px;
 }
 
 .recommendation-metric-box {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 7px;
-    padding: 12px;
+    min-width: 0;
+    padding: 15px;
     background: #f8fafc;
     border: 1px solid #e2e8f0;
-    border-radius: 9px;
-}
-
-.metric-label {
-    color: #64748b;
-    font-size: 11px;
-    font-weight: 600;
+    border-radius: 10px;
 }
 
 .recommendation-metric-box strong {
     color: #172033;
-    font-size: 15px;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.recommendation-metric-box p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
 }
 
 .trend-improving {
@@ -359,71 +322,161 @@
     color: #dc2626 !important;
 }
 
-.recommendation-group {
-    margin-top: 14px;
+.trend-insufficient-data,
+.trend-unavailable {
+    color: #64748b !important;
 }
 
-.group-ambitious,
-.group-attainable {
-    display: inline-block;
-    padding: 6px 11px;
-    border-radius: 6px;
+/* Detailed analysis */
+
+.recommendation-expand-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #fff;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.recommendation-expand-btn:hover {
+    background: #f8fafc;
+}
+
+.recommendation-expand-btn span {
+    font-size: 18px;
+}
+
+.recommendation-expanded {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.recommendation-expanded h4 {
+    margin: 0 0 7px;
+    color: #172033;
+    font-size: 14px;
+}
+
+.analysis-description {
+    margin: 0 0 12px;
+    color: #64748b;
     font-size: 12px;
+}
+
+.year-coverage-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.year-coverage-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #f8fafc;
+}
+
+.year-coverage-item>strong:first-child {
+    color: #334155;
+    font-size: 13px;
+}
+
+.year-coverage-item>span {
+    color: #64748b;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.year-coverage-item>strong:nth-child(3) {
+    color: #172033;
+    font-size: 16px;
+}
+
+.year-available {
+    border-color: #bbf7d0;
+    background: #f0fdf4;
+}
+
+.year-missing {
+    border-style: dashed;
+}
+
+.year-status {
     font-weight: 700;
 }
 
-.group-ambitious {
-    background: #fff7ed;
-    color: #c2410c;
+.year-available .year-status {
+    color: #15803d !important;
 }
 
-.group-attainable {
-    background: #ecfdf5;
-    color: #047857;
+.year-missing .year-status {
+    color: #94a3b8 !important;
 }
 
-@media (max-width: 850px) {
-    .recommendation-extra-metrics {
-        grid-template-columns: repeat(2, minmax(110px, 1fr));
-    }
+.analysis-explanation {
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
 }
 
-@media (max-width: 450px) {
-    .recommendation-extra-metrics {
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-    }
+.analysis-explanation p {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
 
-    .recommendation-metric-box {
-        padding: 9px;
-    }
+/* Notices and empty states */
+
+.recommendation-notice {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #dbeafe;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.5;
 }
 
 .recommendation-error {
+    padding: 15px 18px;
+    margin: 16px 0;
     background: #fff1f0;
     border: 1px solid #f5c2c0;
     border-radius: 10px;
-    padding: 16px 20px;
-    margin: 16px 0;
     color: #9f2929;
 }
 
 .recommendation-error strong {
     display: block;
-    font-size: 15px;
+    font-size: 14px;
     margin-bottom: 6px;
 }
 
 .recommendation-error p {
     margin: 0;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
 }
 
 .recommendation-empty {
-    text-align: center;
     padding: 40px 24px;
     margin: 20px 0;
+    text-align: center;
     border: 1px dashed #cbd5e1;
     border-radius: 12px;
     background: #f8fafc;
@@ -441,4 +494,195 @@
     color: #64748b;
     font-size: 14px;
     line-height: 1.6;
+}
+
+.recommendation-note {
+    margin-top: 20px;
+    text-align: right;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .recommendation-metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .year-coverage-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .recommendations-page {
+        padding: 18px;
+    }
+
+    .recommendations-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .recommendation-card {
+        padding: 15px;
+    }
+
+    .recommendation-title-row {
+        flex-direction: column;
+    }
+
+    .recommendation-actions {
+        margin-left: auto;
+    }
+
+    .recommendation-meta {
+        gap: 8px 12px;
+    }
+
+    .analysis-primary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .analysis-hfr-count {
+        align-items: flex-start;
+        width: 100%;
+        padding: 12px 0 0;
+        border-left: 0;
+        border-top: 1px solid #dbe2ea;
+        text-align: left;
+    }
+
+    .year-coverage-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+    .recommendation-metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .recommendation-metric-box {
+        padding: 10px;
+    }
+
+    .recommendation-metric-box strong {
+        font-size: 14px;
+    }
+
+    .recommendation-details h3 {
+        font-size: 15px;
+    }
+
+    .recommendation-card-top {
+        gap: 10px;
+    }
+
+    .recommendation-edit-actions {
+        width: 100%;
+    }
+
+    .recommendation-edit-actions button {
+        flex: 1;
+    }
+}
+
+.seat-comparisons-section {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-color, #e5e7eb);
+}
+
+.seat-comparisons-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.seat-comparisons-title h4 {
+    margin: 0;
+}
+
+.seat-comparisons-title span {
+    font-size: 0.85rem;
+    color: var(--text-secondary, #6b7280);
+}
+
+.seat-comparisons-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.seat-comparison-card {
+    padding: 14px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 10px;
+    background: var(--card-background, #fff);
+    min-width: 0;
+}
+
+.seat-comparison-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.seat-comparison-heading>div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.seat-comparison-heading>div span,
+.seat-comparison-explanation {
+    font-size: 0.82rem;
+    color: var(--text-secondary, #6b7280);
+}
+
+.seat-comparison-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.seat-comparison-stats>div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.seat-comparison-stats span {
+    font-size: 0.75rem;
+    color: var(--text-secondary, #6b7280);
+}
+
+.seat-comparison-stats strong {
+    font-size: 0.88rem;
+    overflow-wrap: anywhere;
+}
+
+.seat-comparison-explanation {
+    margin: 12px 0 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .seat-comparisons-list {
+        grid-template-columns: 1fr;
+    }
+
+    .seat-comparison-heading {
+        flex-wrap: wrap;
+    }
 }
